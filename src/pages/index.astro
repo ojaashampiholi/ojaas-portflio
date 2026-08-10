@@ -1,0 +1,1234 @@
+---
+import ProfileHeader from "../components/ProfileHeader.astro";
+import ResumeSection from "../components/ResumeSection.astro";
+import TopicsCloud from "../components/TopicsCloud.astro";
+import PostsList from "../components/PostsList.astro";
+import MediumSection from "../components/MediumSection.astro";
+import profile from "../data/profile.json";
+import topics from "../data/topics.json";
+import posts from "../data/posts.json";
+import medium from "../data/medium.json";
+---
+
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{profile.name || "Portfolio"}</title>
+
+<style>
+  :global(*) {
+    box-sizing: border-box;
+  }
+
+  :global(html) {
+    scroll-behavior: smooth;
+  }
+
+  :global(body) {
+    margin: 0;
+    background: #f7f4ed;
+    color: #191919;
+    font-family:
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Inter,
+      system-ui,
+      sans-serif;
+    line-height: 1.6;
+  }
+
+  :global(::selection) {
+    background: #d9ff62;
+    color: #111;
+  }
+
+  main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 2rem 7rem;
+  }
+
+  /* -----------------------------------------
+     NAV
+  ----------------------------------------- */
+
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid rgba(25, 25, 25, 0.1);
+  }
+
+  .nav-name {
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #191919;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  .nav-links a {
+    color: #555;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .nav-links a:hover {
+    color: #191919;
+  }
+
+  /* -----------------------------------------
+     HERO
+  ----------------------------------------- */
+
+  .hero {
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    align-items: center;
+    gap: 5rem;
+    padding: 7rem 0 6rem;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #555;
+    margin-bottom: 1.5rem;
+  }
+
+  .eyebrow::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #b7d934;
+  }
+
+  .hero h1 {
+    max-width: 780px;
+    margin: 0;
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: clamp(4rem, 8vw, 7.5rem);
+    font-weight: 400;
+    letter-spacing: -0.065em;
+    line-height: 0.92;
+  }
+
+  .hero h1 span {
+    color: #777;
+  }
+
+  .hero-intro {
+    max-width: 620px;
+    margin: 2rem 0 0;
+    font-size: 1.2rem;
+    line-height: 1.7;
+    color: #555;
+  }
+
+  .hero-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 2rem;
+  }
+
+  .hero-link {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.65rem 1rem;
+    border: 1px solid #191919;
+    border-radius: 999px;
+    color: #191919;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition:
+      background 0.2s ease,
+      transform 0.2s ease;
+  }
+
+  .hero-link:hover {
+    background: #191919;
+    color: white;
+    text-decoration: none;
+    transform: translateY(-2px);
+  }
+
+  /* -----------------------------------------
+     HERO SIDE
+  ----------------------------------------- */
+
+  .hero-note {
+    position: relative;
+    padding: 2rem;
+    border: 1px solid rgba(25, 25, 25, 0.15);
+    background: #fffdf8;
+    transform: rotate(2deg);
+    box-shadow: 8px 8px 0 #d9ff62;
+  }
+
+  .hero-note::before {
+    content: "CURRENTLY";
+    display: block;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #777;
+  }
+
+  .hero-note p {
+    margin: 0;
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.65rem;
+    line-height: 1.25;
+  }
+
+  /* -----------------------------------------
+     SECTION
+  ----------------------------------------- */
+
+  .section {
+    margin-top: 7rem;
+  }
+
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid rgba(25, 25, 25, 0.15);
+    padding-bottom: 1rem;
+  }
+
+  .section-number {
+    font-size: 0.75rem;
+    color: #888;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+  }
+
+  .section h2 {
+    margin: 0;
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    font-weight: 400;
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+
+  /* -----------------------------------------
+     EXPERIENCE
+  ----------------------------------------- */
+
+  .experience-section {
+    display: grid;
+    grid-template-columns: 0.3fr 1fr;
+    gap: 5rem;
+  }
+
+  .experience-intro {
+    color: #666;
+    font-size: 0.95rem;
+  }
+
+  .experience-intro p {
+    margin-top: 0;
+  }
+
+  .experience {
+    border-top: 1px solid rgba(25, 25, 25, 0.15);
+  }
+
+  .experience-item {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 2rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid rgba(25, 25, 25, 0.15);
+  }
+
+  .experience-date {
+    font-size: 0.78rem;
+    color: #777;
+    padding-top: 0.25rem;
+  }
+
+  .experience-title {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+
+  .experience-company {
+    margin: 0.2rem 0 1rem;
+    color: #777;
+    font-size: 0.9rem;
+  }
+
+  .experience-highlights {
+    margin: 0;
+    padding-left: 1.2rem;
+    color: #555;
+  }
+
+  .experience-highlights li {
+    margin-bottom: 0.5rem;
+  }
+
+  /* -----------------------------------------
+     TOPICS
+  ----------------------------------------- */
+
+  .topics-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    max-width: 900px;
+  }
+
+  .topic {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.8rem 1.2rem;
+    border: 1px solid #191919;
+    border-radius: 999px;
+    background: #fffdf8;
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.1rem;
+    transition:
+      transform 0.2s ease,
+      background 0.2s ease;
+  }
+
+  .topic:hover {
+    transform: translateY(-4px) rotate(-1deg);
+    background: #d9ff62;
+  }
+
+  .topic:nth-child(2n) {
+    transform: rotate(1deg);
+  }
+
+  .topic:nth-child(3n) {
+    transform: rotate(-1deg);
+  }
+
+  /* -----------------------------------------
+     MEDIUM / POSTS
+  ----------------------------------------- */
+
+  .posts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .post-card {
+    min-height: 250px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #fffdf8;
+    border: 1px solid rgba(25, 25, 25, 0.15);
+    text-decoration: none;
+    color: #191919;
+    transition:
+      transform 0.25s ease,
+      box-shadow 0.25s ease;
+  }
+
+  .post-card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 7px 7px 0 #d9ff62;
+    text-decoration: none;
+  }
+
+  .post-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.72rem;
+    color: #777;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .post-card h3 {
+    max-width: 650px;
+    margin: 2rem 0 0;
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+  }
+
+  /* -----------------------------------------
+     MEDIUM FEATURE
+  ----------------------------------------- */
+
+  .medium-feature {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 1.25rem;
+  }
+
+  .medium-main {
+    min-height: 360px;
+    padding: 2.5rem;
+    background: #191919;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .medium-main h3 {
+    max-width: 700px;
+    margin: 1rem 0;
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+  }
+
+  .medium-main a {
+    color: #d9ff62;
+  }
+
+  .medium-side {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .medium-side article {
+    flex: 1;
+    padding: 1.75rem;
+    background: #d9ff62;
+    color: #191919;
+  }
+
+  .medium-side h4 {
+    margin: 0.5rem 0 0;
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+
+  /* -----------------------------------------
+     FOOTER
+  ----------------------------------------- */
+
+  footer {
+    margin-top: 9rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(25, 25, 25, 0.15);
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    color: #777;
+    font-size: 0.85rem;
+  }
+
+  /* -----------------------------------------
+     RESPONSIVE
+  ----------------------------------------- */
+
+  @media (max-width: 800px) {
+    main {
+      padding: 0 1.25rem 4rem;
+    }
+
+    .nav-links {
+      display: none;
+    }
+
+    .hero {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      padding: 5rem 0 4rem;
+      min-height: auto;
+    }
+
+    .hero h1 {
+      font-size: clamp(3.5rem, 17vw, 6rem);
+    }
+
+    .hero-note {
+      max-width: 400px;
+    }
+
+    .section {
+      margin-top: 5rem;
+    }
+
+    .experience-section {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .experience-item {
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+    }
+
+    .posts-grid,
+    .medium-feature {
+      grid-template-columns: 1fr;
+    }
+
+    footer {
+      flex-direction: column;
+    }
+  }
+
+  /* -----------------------------------------
+    WRITING
+  ----------------------------------------- */
+
+  .writing-section {
+    position: relative;
+  }
+
+  .writing-intro {
+    padding: 1rem 0 5rem;
+  }
+
+  .writing-kicker {
+    display: block;
+
+    margin-bottom: 1.25rem;
+
+    color: #777;
+
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+  }
+
+  .writing-heading-row {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 5rem;
+    align-items: end;
+  }
+
+  .writing-heading-row h3 {
+    margin: 0;
+
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -0.055em;
+  }
+
+  .writing-heading-row p {
+    max-width: 400px;
+
+    margin: 0;
+
+    color: #666;
+
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+
+  /* -----------------------------------------
+    WRITING GROUP
+  ----------------------------------------- */
+
+  .writing-group {
+    margin-top: 1rem;
+  }
+
+  .writing-group + .writing-group {
+    margin-top: 5rem;
+  }
+
+  .writing-group-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 1.25rem 0;
+
+    border-top: 1px solid rgba(25, 25, 25, 0.2);
+    border-bottom: 1px solid rgba(25, 25, 25, 0.12);
+  }
+
+  .writing-group-header > div {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+  }
+
+  .writing-index {
+    color: #999;
+
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+
+  .writing-group-header h3 {
+    margin: 0;
+
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.8rem;
+    font-weight: 400;
+    letter-spacing: -0.025em;
+  }
+
+  .writing-group-header > a {
+    color: #555;
+
+    font-size: 0.75rem;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    border-bottom: 1px solid #999;
+    padding-bottom: 0.2rem;
+  }
+
+  .writing-group-header > a:hover {
+    color: #191919;
+    border-color: #191919;
+  }
+
+
+  /* -----------------------------------------
+    LINKEDIN CARDS
+  ----------------------------------------- */
+
+  .linkedin-cards {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 1px;
+
+    margin-top: 1.5rem;
+
+    background: rgba(25, 25, 25, 0.15);
+    border: 1px solid rgba(25, 25, 25, 0.15);
+  }
+
+  .linkedin-card {
+    min-height: 270px;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 1.35rem;
+
+    background: #fffdf8;
+
+    transition:
+      transform 0.2s ease,
+      background 0.2s ease;
+  }
+
+  .linkedin-card:hover {
+    position: relative;
+    z-index: 2;
+
+    background: #d9ff62;
+
+    transform: translateY(-5px);
+  }
+
+  .card-top {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+
+    margin-bottom: 1.5rem;
+  }
+
+  .card-number {
+    color: #999;
+
+    font-size: 0.65rem;
+    font-weight: 700;
+  }
+
+  .card-platform {
+    color: #777;
+
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+  }
+
+  .card-date {
+    margin-left: auto;
+
+    color: #aaa;
+
+    font-size: 0.62rem;
+  }
+
+  .linkedin-card p {
+    margin: 0;
+
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.05rem;
+    line-height: 1.45;
+    letter-spacing: -0.01em;
+  }
+
+  .card-link {
+    margin-top: auto;
+    padding-top: 1.5rem;
+
+    color: #555;
+
+    font-size: 0.7rem;
+    font-weight: 600;
+
+    text-decoration: none;
+  }
+
+  .card-link:hover {
+    color: #191919;
+  }
+
+
+  /* -----------------------------------------
+    MEDIUM CARDS
+  ----------------------------------------- */
+
+  .medium-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 1rem;
+
+    margin-top: 1.5rem;
+  }
+
+  .medium-card {
+    position: relative;
+
+    min-height: 340px;
+
+    display: flex;
+    gap: 1.25rem;
+
+    padding: 1.5rem;
+
+    color: #191919;
+    text-decoration: none;
+
+    background: #f3f0e7;
+
+    border: 1px solid rgba(25, 25, 25, 0.12);
+
+    transition:
+      transform 0.25s ease,
+      background 0.25s ease;
+  }
+
+  .medium-card:hover {
+    background: #191919;
+    color: white;
+
+    transform: translateY(-6px);
+  }
+
+  .medium-card:hover .card-platform,
+  .medium-card:hover .card-date,
+  .medium-card:hover p,
+  .medium-card:hover .card-link {
+    color: rgba(255, 255, 255, 0.65);
+  }
+
+  .medium-card-number {
+    color: #999;
+
+    font-size: 0.7rem;
+    font-weight: 700;
+  }
+
+  .medium-card-content {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+  }
+
+  .medium-card .card-top {
+    margin-bottom: 2rem;
+  }
+
+  .medium-card h4 {
+    margin: 0;
+
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.7rem;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+  }
+
+  .medium-card p {
+    margin: 1rem 0 0;
+
+    color: #666;
+
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+
+  .medium-card .card-link {
+    margin-top: auto;
+    padding-top: 2rem;
+  }
+
+  .footer-signature {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .signature-main {
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.1rem;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+  }
+
+  #curiosity-word {
+    display: inline-block;
+
+    color: var(--accent);
+
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease;
+  }
+
+  #curiosity-word.changing {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  .signature-sub {
+    color: var(--text-secondary);
+
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+
+  /* -----------------------------------------
+    MOBILE
+  ----------------------------------------- */
+
+  @media (max-width: 1000px) {
+    .linkedin-cards {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .writing-heading-row {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+  }
+
+  @media (max-width: 650px) {
+    .writing-intro {
+      padding-bottom: 3rem;
+    }
+
+    .writing-heading-row h3 {
+      font-size: 3rem;
+    }
+
+    .writing-group-header {
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .writing-group-header > a {
+      text-align: right;
+    }
+
+    .linkedin-cards {
+      grid-template-columns: 1fr;
+    }
+
+    .linkedin-card {
+      min-height: 220px;
+    }
+
+    .medium-cards {
+      grid-template-columns: 1fr;
+    }
+
+    .medium-card {
+      min-height: 300px;
+    }
+  }
+
+
+</style>
+
+<main>
+
+  <!-- NAVIGATION -->
+  <nav class="nav">
+    <a href="/" class="nav-name">
+      Ojaas Hampiholi
+    </a>
+
+    <div class="nav-links">
+      <a href="#experience">Experience</a>
+      <a href="#interests">Interests</a>
+      <a href="#writing">Writing</a>
+    </div>
+  </nav>
+
+
+  <!-- HERO -->
+  <header class="hero">
+
+    <div>
+      <div class="eyebrow">
+        AI · Data · Product · Writing
+      </div>
+
+      <h1>
+        Building things<br />
+        <span>worth thinking about.</span>
+      </h1>
+
+      <p class="hero-intro">
+        AI and Data Science leader working at the intersection of
+        machine learning, product strategy and engineering.
+        I build systems, write about ideas, and occasionally
+        try to figure out where technology is going next.
+      </p>
+
+      <div class="hero-links">
+        <a class="hero-link" href="#experience">
+          Experience ↓
+        </a>
+
+        <a class="hero-link" href="#writing">
+          Read my writing ↓
+        </a>
+
+        <a
+          class="hero-link"
+          href="https://www.linkedin.com/in/ojaashampiholi/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          LinkedIn ↗
+        </a>
+      </div>
+    </div>
+
+
+    <aside class="hero-note">
+      <p>
+        Currently thinking about AI,
+        intelligent systems, products,
+        and what humans should do with
+        all this new technology.
+      </p>
+    </aside>
+
+  </header>
+
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+
+    <div class="section-header">
+      <h2>Experience</h2>
+      <span class="section-number">01 / CAREER</span>
+    </div>
+
+    <div class="experience-section">
+
+      <div class="experience-intro">
+        <p>
+          A mix of hands-on engineering, machine learning,
+          product thinking and people leadership.
+        </p>
+
+        <p>
+          From production ML systems to customer intelligence
+          at hundreds-of-millions scale.
+        </p>
+      </div>
+
+      <div class="experience">
+        <ResumeSection profile={profile} />
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- INTERESTS -->
+  <section class="section" id="interests">
+
+    <div class="section-header">
+      <h2>Currently interested in</h2>
+      <span class="section-number">02 / THINKING ABOUT</span>
+    </div>
+
+    <div class="topics-wrapper">
+      <TopicsCloud topics={topics.topics || []} />
+    </div>
+
+  </section>
+
+  <!-- WRITING -->
+  <section class="section writing-section" id="writing">
+
+    <div class="section-header">
+      <h2>Writing</h2>
+      <span class="section-number">03 / IDEAS</span>
+    </div>
+
+    <div class="writing-intro">
+      <span class="writing-kicker">THOUGHTS, OBSERVATIONS & EXPERIMENTS</span>
+
+      <div class="writing-heading-row">
+        <h3>
+          Things I've been<br />
+          thinking about.
+        </h3>
+
+        <p>
+          Short thoughts on LinkedIn. Longer ideas on Medium.
+          A running collection of things I'm learning, questioning,
+          building and occasionally overthinking.
+        </p>
+      </div>
+    </div>
+
+
+    <!-- SHORT THOUGHTS -->
+    <div class="writing-group">
+
+      <div class="writing-group-header">
+        <div>
+          <span class="writing-index">01</span>
+          <h3>Short thoughts</h3>
+        </div>
+
+        {profile?.linkedin && (
+          <a
+            href={profile.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Follow on LinkedIn ↗
+          </a>
+        )}
+      </div>
+
+
+      <div class="linkedin-cards">
+
+        {(posts || []).slice(0, 5).map((post, index) => (
+          <article class="linkedin-card">
+
+            <div class="card-top">
+              <span class="card-number">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+
+              <span class="card-platform">
+                LINKEDIN
+              </span>
+
+              {post.publishedAt && (
+                <span class="card-date">
+                  {post.publishedAt}
+                </span>
+              )}
+            </div>
+
+
+            <p>
+              {post.text?.slice(0, 280)}
+              {post.text?.length > 280 ? "…" : ""}
+            </p>
+
+
+            {post.url && (
+              <a
+                href={post.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-link"
+              >
+                Read post ↗
+              </a>
+            )}
+
+          </article>
+        ))}
+
+      </div>
+
+    </div>
+
+
+    <!-- LONGER READS -->
+    <div class="writing-group medium-group">
+
+      <div class="writing-group-header">
+        <div>
+          <span class="writing-index">02</span>
+          <h3>Longer reads</h3>
+        </div>
+
+        {profile?.medium && (
+          <a
+            href={profile.medium}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Read on Medium ↗
+          </a>
+        )}
+      </div>
+
+
+      <div class="medium-cards">
+
+        {(medium?.articles || []).slice(0, 3).map((article, index) => (
+          <a
+            class="medium-card"
+            href={article.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+
+            <div class="medium-card-number">
+              {String(index + 1).padStart(2, "0")}
+            </div>
+
+
+            <div class="medium-card-content">
+
+              <div class="card-top">
+                <span class="card-platform">
+                  MEDIUM
+                </span>
+
+                {article.publishedAt && (
+                  <span class="card-date">
+                    {article.publishedAt}
+                  </span>
+                )}
+              </div>
+
+
+              <h4>
+                {article.title}
+              </h4>
+
+
+              {article.description && (
+                <p>
+                  {article.description}
+                </p>
+              )}
+
+
+              <span class="card-link">
+                Read article ↗
+              </span>
+
+            </div>
+
+          </a>
+        ))}
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>
+      © {new Date().getFullYear()} Ojaas Hampiholi
+    </span>
+
+    <div class="footer-signature">
+      <div class="signature-main">
+        Built with <span id="curiosity-word">curiosity.</span>
+      </div>
+
+      <div class="signature-sub">
+        Still figuring out what to build next.
+      </div>
+    </div>
+
+    <script>
+      const words = [
+        "curiosity.",
+        "questions.",
+        "experiments.",
+        "ideas.",
+        "caffeine.",
+      ];
+
+      const word = document.getElementById("curiosity-word");
+
+      if (word) {
+        let index = 0;
+
+        setInterval(() => {
+          word.classList.add("changing");
+
+          setTimeout(() => {
+            index = (index + 1) % words.length;
+            word.textContent = words[index];
+            word.classList.remove("changing");
+          }, 250);
+        }, 3000);
+      }
+    </script>
+
+  </footer>
+
+</main>
+
+</html>

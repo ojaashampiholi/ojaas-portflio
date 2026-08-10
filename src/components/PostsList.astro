@@ -1,0 +1,226 @@
+---
+const { posts, profile } = Astro.props;
+
+const items = Array.isArray(posts) ? posts : [];
+
+function formatDate(date) {
+  if (!date) return "";
+
+  const parsed = new Date(date);
+
+  if (Number.isNaN(parsed.getTime())) {
+    return "";
+  }
+
+  return parsed.toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+  });
+}
+---
+
+<div class="posts-list">
+  {items.length === 0 ? (
+    <div class="empty-state">
+      <p>
+        No posts pulled yet — the weekly pipeline populates this.
+      </p>
+    </div>
+  ) : (
+    <div class="posts">
+      {items.map((p, index) => (
+        <article class="post">
+          <div class="post-number">
+            {String(index + 1).padStart(2, "0")}
+          </div>
+
+          <div class="post-body">
+            <div class="post-meta">
+              <span>LINKEDIN</span>
+
+              {formatDate(p.publishedAt) && (
+                <span>{formatDate(p.publishedAt)}</span>
+              )}
+            </div>
+
+            <p class="post-text">
+              {p.text?.slice(0, 280)}
+              {p.text?.length > 280 ? "…" : ""}
+            </p>
+
+            {p.url && (
+              <a
+                href={p.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="post-link"
+              >
+                View on LinkedIn ↗
+              </a>
+            )}
+          </div>
+        </article>
+      ))}
+    </div>
+  )}
+
+  <div class="follow">
+    {profile?.linkedin ? (
+      <p>
+        For regular updates, browse more on{" "}
+        <a
+          href={profile.linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>{" "}
+        and follow {profile.name?.split(" ")[0] || "me"} there.
+      </p>
+    ) : (
+      <p>
+        Add your LinkedIn URL to profile.json to link here.
+      </p>
+    )}
+  </div>
+</div>
+
+<style>
+  .posts-list {
+    width: 100%;
+  }
+
+  .empty-state {
+    padding: 2rem 0;
+    color: #777;
+  }
+
+  .empty-state p {
+    margin: 0;
+  }
+
+  .posts {
+    border-top: 1px solid rgba(25, 25, 25, 0.15);
+  }
+
+  .post {
+    display: grid;
+    grid-template-columns: 60px minmax(0, 1fr);
+    gap: 1.5rem;
+
+    padding: 2rem 0;
+
+    border-bottom: 1px solid rgba(25, 25, 25, 0.15);
+
+    transition: padding-left 0.2s ease;
+  }
+
+  .post:hover {
+    padding-left: 0.7rem;
+  }
+
+  .post-number {
+    padding-top: 0.2rem;
+
+    color: #999;
+
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+
+  .post-body {
+    min-width: 0;
+  }
+
+  .post-meta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    margin-bottom: 0.8rem;
+
+    color: #888;
+
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+
+  .post-meta span:last-child {
+    color: #aaa;
+    font-weight: 500;
+  }
+
+  .post-text {
+    max-width: 800px;
+
+    margin: 0;
+
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.35rem;
+    line-height: 1.4;
+    letter-spacing: -0.015em;
+  }
+
+  .post-link {
+    display: inline-block;
+
+    margin-top: 1rem;
+
+    color: #191919;
+
+    font-size: 0.78rem;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    border-bottom: 1px solid #191919;
+    padding-bottom: 0.15rem;
+
+    transition:
+      color 0.2s ease,
+      border-color 0.2s ease;
+  }
+
+  .post-link:hover {
+    color: #777;
+    border-color: #777;
+  }
+
+  .follow {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+
+    border-top: 1px solid rgba(25, 25, 25, 0.15);
+  }
+
+  .follow p {
+    margin: 0;
+
+    color: #777;
+
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .follow a {
+    color: #191919;
+    font-weight: 600;
+
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  @media (max-width: 650px) {
+    .post {
+      grid-template-columns: 35px minmax(0, 1fr);
+      gap: 0.75rem;
+    }
+
+    .post-text {
+      font-size: 1.15rem;
+    }
+  }
+</style>

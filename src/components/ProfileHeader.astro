@@ -1,0 +1,186 @@
+---
+const { profile } = Astro.props;
+---
+
+<header class="profile-header">
+  <div class="profile-main">
+    <p class="eyebrow">AI · DATA · ENGINEERING · WRITING</p>
+
+    <h1>{profile?.name || "Ojaas Hampiholi"}</h1>
+
+    {profile?.headline && (
+      <p class="headline">{profile.headline}</p>
+    )}
+
+    {profile?.summary && (
+      <p class="summary">{profile.summary}</p>
+    )}
+
+    <div class="profile-links">
+      {profile?.linkedin && (
+        <a
+          href={profile.linkedin}
+          target="_blank"
+          rel="noreferrer"
+        >
+          LinkedIn ↗
+        </a>
+      )}
+
+      {profile?.github && (
+        <a
+          href={profile.github}
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub ↗
+        </a>
+      )}
+
+      {profile?.medium && (
+        <a
+          href={profile.medium}
+          target="_blank"
+          rel="noreferrer"
+        >
+          Medium ↗
+        </a>
+      )}
+
+      {profile?.email && (
+        <a href={`mailto:${profile.email}`}>
+          Email ↗
+        </a>
+      )}
+    </div>
+  </div>
+
+  <div class="profile-note">
+    <span>NOW</span>
+
+    <p>
+      Building with AI,<br />
+      thinking about what's next.
+    </p>
+  </div>
+</header>
+
+<style>
+  .profile-header {
+    min-height: 620px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.6fr);
+    align-items: center;
+    gap: 5rem;
+    padding: 7rem 0 6rem;
+  }
+
+  .eyebrow {
+    margin: 0 0 1.5rem;
+    color: #666;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+  }
+
+  .eyebrow::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 0.55rem;
+    border-radius: 50%;
+    background: #b8d63b;
+  }
+
+  h1 {
+    margin: 0;
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: clamp(4rem, 8vw, 7.5rem);
+    font-weight: 400;
+    line-height: 0.9;
+    letter-spacing: -0.065em;
+  }
+
+  .headline {
+    max-width: 650px;
+    margin: 2rem 0 0;
+    font-size: 1.3rem;
+    color: #333;
+  }
+
+  .summary {
+    max-width: 650px;
+    margin: 1rem 0 0;
+    color: #666;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-top: 2rem;
+  }
+
+  .profile-links a {
+    padding: 0.65rem 1rem;
+    border: 1px solid #191919;
+    border-radius: 999px;
+    color: #191919;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition:
+      background 0.2s ease,
+      color 0.2s ease,
+      transform 0.2s ease;
+  }
+
+  .profile-links a:hover {
+    background: #191919;
+    color: white;
+    transform: translateY(-2px);
+  }
+
+  .profile-note {
+    padding: 2rem;
+    background: #fffdf8;
+    border: 1px solid rgba(25, 25, 25, 0.15);
+    box-shadow: 8px 8px 0 #d9ff62;
+    transform: rotate(2deg);
+  }
+
+  .profile-note span {
+    display: block;
+    margin-bottom: 1rem;
+    color: #777;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+  }
+
+  .profile-note p {
+    margin: 0;
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.6rem;
+    line-height: 1.25;
+  }
+
+  @media (max-width: 800px) {
+    .profile-header {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      min-height: auto;
+      padding: 5rem 0 4rem;
+    }
+
+    h1 {
+      font-size: clamp(3.5rem, 17vw, 6rem);
+    }
+
+    .profile-note {
+      max-width: 400px;
+    }
+  }
+</style>

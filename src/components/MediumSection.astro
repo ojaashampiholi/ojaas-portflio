@@ -1,0 +1,341 @@
+---
+const { medium, profile } = Astro.props;
+
+const articles = Array.isArray(medium?.articles)
+  ? medium.articles
+  : [];
+
+const topics = Array.isArray(medium?.topics)
+  ? medium.topics
+  : [];
+---
+
+<div class="medium-section">
+
+  {articles.length === 0 ? (
+    <div class="empty-state">
+      <p>No Medium articles found yet.</p>
+    </div>
+  ) : (
+    <div>
+
+      <div class="writing-intro">
+
+        <div>
+          <span class="label">WRITING</span>
+
+          <h3>
+            Ideas, experiments<br />
+            &amp; things I've learned.
+          </h3>
+        </div>
+
+        {profile?.medium && (
+          <a
+            class="medium-link"
+            href={profile.medium}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Read everything ↗
+          </a>
+        )}
+
+      </div>
+
+
+      {topics.length > 0 && (
+        <div class="topics">
+
+          <span class="topics-label">
+            I WRITE ABOUT
+          </span>
+
+          <div class="topic-list">
+
+            {topics.map((topic) => (
+              <span class="topic">
+                {topic.label}
+              </span>
+            ))}
+
+          </div>
+
+        </div>
+      )}
+
+
+      <div class="articles">
+
+        {articles.map((article, index) => (
+          <a
+            class={index === 0 ? "article featured" : "article"}
+            href={article.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+
+            <div class="article-number">
+              {String(index + 1).padStart(2, "0")}
+            </div>
+
+            <div class="article-content">
+
+              <div class="article-meta">
+
+                <span>MEDIUM</span>
+
+                {article.publishedAt && (
+                  <span>{article.publishedAt}</span>
+                )}
+
+              </div>
+
+              <h4>
+                {article.title}
+              </h4>
+
+              {article.description && (
+                <p>
+                  {article.description}
+                </p>
+              )}
+
+              <span class="read-more">
+                Read article →
+              </span>
+
+            </div>
+
+          </a>
+        ))}
+
+      </div>
+
+    </div>
+  )}
+
+</div>
+
+<style>
+  .medium-section {
+    width: 100%;
+  }
+
+  .empty-state {
+    padding: 2rem 0;
+    color: #777;
+  }
+
+  .empty-state p {
+    margin: 0;
+  }
+
+  .writing-intro {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+
+    padding-bottom: 2rem;
+
+    border-bottom: 1px solid rgba(25, 25, 25, 0.15);
+  }
+
+  .label,
+  .topics-label {
+    display: block;
+
+    margin-bottom: 0.8rem;
+
+    color: #777;
+
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+  }
+
+  .writing-intro h3 {
+    margin: 0;
+
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: clamp(2rem, 4vw, 3.3rem);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+  }
+
+  .medium-link {
+    flex-shrink: 0;
+
+    color: #191919;
+
+    font-size: 0.85rem;
+    text-decoration: none;
+
+    border-bottom: 1px solid #191919;
+    padding-bottom: 0.2rem;
+  }
+
+  .medium-link:hover {
+    color: #777;
+    border-color: #777;
+  }
+
+  .topics {
+    padding: 2rem 0;
+
+    border-bottom: 1px solid rgba(25, 25, 25, 0.15);
+  }
+
+  .topic-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+
+  .topic {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 0.55rem 0.9rem;
+
+    background: #d9ff62;
+    border-radius: 999px;
+
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 0.85rem;
+
+    transition:
+      transform 0.2s ease,
+      background 0.2s ease;
+  }
+
+  .topic:hover {
+    background: #191919;
+    color: white;
+    transform: translateY(-2px);
+  }
+
+  .articles {
+    width: 100%;
+  }
+
+  .article {
+    display: grid;
+    grid-template-columns: 70px minmax(0, 1fr);
+    gap: 1.5rem;
+
+    padding: 2.25rem 0;
+
+    color: #191919;
+    text-decoration: none;
+
+    border-bottom: 1px solid rgba(25, 25, 25, 0.15);
+
+    transition: padding-left 0.2s ease;
+  }
+
+  .article:hover {
+    padding-left: 0.75rem;
+  }
+
+  .article-number {
+    padding-top: 0.2rem;
+
+    color: #999;
+
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+
+  .article-content {
+    min-width: 0;
+  }
+
+  .article-meta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    margin-bottom: 0.7rem;
+
+    color: #888;
+
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+
+  .article-meta span:last-child {
+    color: #aaa;
+    font-weight: 500;
+  }
+
+  .article h4 {
+    max-width: 800px;
+
+    margin: 0;
+
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.65rem;
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+  }
+
+  .article p {
+    max-width: 720px;
+
+    margin: 0.8rem 0 0;
+
+    color: #666;
+
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .read-more {
+    display: inline-block;
+
+    margin-top: 1rem;
+
+    color: #555;
+
+    font-size: 0.78rem;
+  }
+
+  .featured {
+    padding-top: 2.75rem;
+    padding-bottom: 2.75rem;
+  }
+
+  .featured h4 {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+  }
+
+  @media (max-width: 650px) {
+    .writing-intro {
+      display: block;
+    }
+
+    .medium-link {
+      display: inline-block;
+      margin-top: 1.5rem;
+    }
+
+    .article {
+      grid-template-columns: 40px minmax(0, 1fr);
+      gap: 0.75rem;
+    }
+
+    .article h4 {
+      font-size: 1.35rem;
+    }
+
+    .featured h4 {
+      font-size: 1.65rem;
+    }
+  }
+</style>

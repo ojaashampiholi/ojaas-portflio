@@ -1,0 +1,123 @@
+---
+const { topics } = Astro.props;
+---
+
+<div class="topics-section">
+
+  {topics.length === 0 ? (
+    <div class="topics-empty">
+      <p>
+        No topics generated yet — runs after the pipeline has processed some posts.
+      </p>
+    </div>
+  ) : (
+    <div class="topics-cloud">
+      {topics.map((t, index) => {
+        const weight = Number(t.weight) || 5;
+
+        // Convert the 1–10 weight into a controlled visual scale.
+        const size = 0.9 + (weight / 10) * 0.8;
+
+        return (
+          <span
+            class:list={[
+              "topic",
+              {
+                "topic-large": weight >= 8,
+                "topic-medium": weight >= 5 && weight < 8,
+                "topic-small": weight < 5,
+              },
+            ]}
+            style={`--topic-size: ${size}rem; --topic-index: ${index};`}
+          >
+            {t.label}
+          </span>
+        );
+      })}
+    </div>
+  )}
+
+</div>
+
+<style>
+  .topics-section {
+    width: 100%;
+  }
+
+  .topics-empty {
+    padding: 2rem 0;
+    color: #777;
+  }
+
+  .topics-empty p {
+    margin: 0;
+  }
+
+  .topics-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.7rem;
+    max-width: 850px;
+  }
+
+  .topic {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.65rem 1rem;
+
+    border: 1px solid rgba(25, 25, 25, 0.16);
+    border-radius: 999px;
+
+    background: #fffdf8;
+    color: #191919;
+
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: var(--topic-size);
+    line-height: 1;
+
+    transition:
+      transform 0.2s ease,
+      background 0.2s ease,
+      border-color 0.2s ease;
+  }
+
+  .topic-large {
+    background: #d9ff62;
+    border-color: #d9ff62;
+    padding: 0.8rem 1.2rem;
+  }
+
+  .topic-medium {
+    background: #f5f2e9;
+  }
+
+  .topic-small {
+    color: #555;
+  }
+
+  .topic:hover {
+    transform: translateY(-4px) rotate(-1deg);
+    background: #191919;
+    border-color: #191919;
+    color: white;
+  }
+
+  .topic:nth-child(2n):hover {
+    transform: translateY(-4px) rotate(1deg);
+  }
+
+  @media (max-width: 650px) {
+    .topics-cloud {
+      gap: 0.5rem;
+    }
+
+    .topic {
+      padding: 0.55rem 0.8rem;
+    }
+
+    .topic-large {
+      padding: 0.65rem 0.95rem;
+    }
+  }
+</style>

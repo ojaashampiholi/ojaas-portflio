@@ -1,0 +1,46 @@
+{
+  "topics": [
+    {
+      "label": "Artificial Intelligence",
+      "weight": 10
+    },
+    {
+      "label": "Machine Learning",
+      "weight": 9
+    },
+    {
+      "label": "Data Science",
+      "weight": 8
+    },
+    {
+      "label": "Agentic AI",
+      "weight": 7
+    },
+    {
+      "label": "Model Context Protocol",
+      "weight": 6
+    },
+    {
+      "label": "Reinforcement Learning",
+      "weight": 5
+    },
+    {
+      "label": "Genetic Programming",
+      "weight": 4
+    },
+    {
+      "label": "Deep Learning",
+      "weight": 3
+    },
+    {
+      "label": "Audio Source Separation",
+      "weight": 2
+    },
+    {
+      "label": "Beamforming",
+      "weight": 1
+    }
+  ],
+  "generatedWith": "llama-3.1-8b-instant",
+  "generatedAt": "2026-08-10T05:58:55.119Z"
+}

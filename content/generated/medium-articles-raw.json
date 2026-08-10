@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Impossible Art of Teaching Machines to Hear Like Humans",
+    "url": "https://ojaashampiholi.medium.com/the-impossible-art-of-teaching-machines-to-hear-like-humans-2456a05f7b0f?source=rss-9d38e744e2f1------2",
+    "publishedAt": "Sun, 27 Jul 2025 18:30:47 GMT",
+    "description": "Picture this: you&#x2019;re at a loud dinner party. The kind where four people are talking over each other, someone&#x2019;s dog is barking at nothing&#x2026; Continue reading on Medium »"
+  },
+  {
+    "title": "Forecasting 101: A Beginner’s Guide",
+    "url": "https://ojaashampiholi.medium.com/forecasting-101-a-beginners-guide-ed0e1c5dacf2?source=rss-9d38e744e2f1------2",
+    "publishedAt": "Sat, 08 Mar 2025 12:18:43 GMT",
+    "description": "Forecasting is a crucial tool in business and finance, enabling organizations to anticipate and prepare for future trends and changes in&#x2026; Continue reading on Medium »"
+  },
+  {
+    "title": "Simplifying Software Debugging: A Closer Look at Probabilistic Delta Debugging",
+    "url": "https://ojaashampiholi.medium.com/simplifying-software-debugging-a-closer-look-at-probabilistic-delta-debugging-2bc25fed458e?source=rss-9d38e744e2f1------2",
+    "publishedAt": "Mon, 12 Aug 2024 17:52:41 GMT",
+    "description": "Photo by Caspar Camille Rubin on Unsplash Imagine you’re a software developer, and your code is riddled with bugs. You need to identify the root cause of the issue, but the codebase is massive, and manually debugging each line is a daunting task. This is where delta debugging comes in — a technique used to isolate the problematic part of the code. Recently, researchers have made significant improvements to this technique using probabilistic methods. In this article, we’ll delve into the world of probabilistic delta debugging and explore the insights and simplifications proposed by a team of re"
+  },
+  {
+    "title": "Unleashing the Power of Raspberry Pi: Building Your Own Home Server",
+    "url": "https://ojaashampiholi.medium.com/unleashing-the-power-of-raspberry-pi-building-your-own-home-server-86d717f00213?source=rss-9d38e744e2f1------2",
+    "publishedAt": "Mon, 20 May 2024 03:52:04 GMT",
+    "description": "Image Uploaded by Igor Omilaev on Unsplash In the digital age, where connectivity and data management are paramount, having a reliable home server can streamline your life in remarkable ways. Enter Raspberry Pi, the credit-card-sized computer that packs a punch. In this series of articles, we’ll embark on a journey to harness the full potential of Raspberry Pi and construct your very own home server, tailored to your needs. Introduction: The Versatile Raspberry Pi Raspberry Pi isn’t just a hobbyist’s dream; it’s a robust computing platform capable of handling diverse tasks. From media streamin"
+  },
+  {
+    "title": "PySpark Analysis on Airport Data",
+    "url": "https://medium.com/data-science/pyspark-analysis-on-airport-data-6d10aaf9cbb1?source=rss-9d38e744e2f1------2",
+    "publishedAt": "Sun, 16 May 2021 22:48:40 GMT",
+    "description": "Analyzing Airport and Flights Data using Big Data Platform PySpark and Google Collaboratory Notebook Photo by Carlos Muza on Unsplash Big data is a collection of massive and complex data sets and data volume that include huge quantities of data, data management capabilities, social media analytics, and real-time data. Big Data means data that can not be processed by streamlined processing methods because of the sheer huge size of data to be processed. Big Data is also defined as the system of handling large amounts of data to produce results in real-time with very little latency. Apache Spark "
+  },
+  {
+    "title": "OPTICAL MUSIC RECOGNITION",
+    "url": "https://ojaashampiholi.medium.com/optical-music-recognition-6257a9bcca52?source=rss-9d38e744e2f1------2",
+    "publishedAt": "Mon, 26 Apr 2021 16:52:10 GMT",
+    "description": "Photo by Valentino Funghi on Unsplash PROBLEM STATEMENT Given a portion of a musical score (PNG Image) as input, we need to find the Notes, Quarter Rests and Eighth Rests based on the 3 optical symbols (pre-defined as templates) in the test_images folder using techniques like Hough Transform, Naive and Edge Detection Based Template Matching. The github repository for the same is given below. ojaashampiholi/Optical_Music_Recognition ALGORITHM OVERVIEW Template for Notes Template for Quarter Rest Template for Eighth Rest 1. Music Sheet Image is given as input by the user. 2. The application has "
+  },
+  {
+    "title": "Image Compression — DCT Method",
+    "url": "https://medium.com/data-science/image-compression-dct-method-f2bb79419587?source=rss-9d38e744e2f1------2",
+    "publishedAt": "Sun, 14 Mar 2021 00:36:53 GMT",
+    "description": "Image Compression — DCT Method DCT based Image Compression The figure above shows the flow of steps used in the implementation of the following algorithm We can see that there has been an exponential rise in computing resources and data in recent years. Although both computing resources and data are growing, there is a stark contrast between the growth rates of the same. We now have very large volumes of data and not enough computing resources to process those in decent amount of time. This leads us to one of the main problems that the world has been facing right now. How can we compress the d"
+  }
+]

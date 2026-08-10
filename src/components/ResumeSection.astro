@@ -1,0 +1,357 @@
+---
+const { profile } = Astro.props;
+
+const experience = Array.isArray(profile?.experience)
+  ? profile.experience
+  : [];
+
+const education = Array.isArray(profile?.education)
+  ? profile.education
+  : [];
+
+const skills = Array.isArray(profile?.skills)
+  ? profile.skills
+  : [];
+---
+
+<div class="resume">
+
+  <!-- EXPERIENCE -->
+
+  {experience.length === 0 ? (
+    <div class="empty">
+      <p>
+        No job history yet — add
+        <code>content/resume.pdf</code>
+        and run the pipeline.
+      </p>
+    </div>
+  ) : (
+    <div class="experience">
+
+      {experience.map((job, index) => (
+        <article class="job">
+
+          <div class="job-marker">
+            <span>{String(index + 1).padStart(2, "0")}</span>
+          </div>
+
+          <div class="job-content">
+
+            <div class="job-top">
+
+              <div>
+                <h3>{job.position}</h3>
+
+                <p class="company">
+                  {job.company}
+                </p>
+              </div>
+
+              <div class="dates">
+                {job.dates}
+              </div>
+
+            </div>
+
+            {job.responsibilities?.length > 0 && (
+              <ul class="highlights">
+                {job.responsibilities.map((responsibility) => (
+                  <li>{responsibility}</li>
+                ))}
+              </ul>
+            )}
+
+            {job.achievements?.length > 0 && (
+              <ul class="highlights">
+                {job.achievements.map((achievement) => (
+                  <li>{achievement}</li>
+                ))}
+              </ul>
+            )}
+
+          </div>
+
+        </article>
+      ))}
+
+    </div>
+  )}
+
+
+  <!-- EDUCATION -->
+
+  {education.length > 0 && (
+    <section class="subsection">
+
+      <div class="subsection-heading">
+        <span>EDUCATION</span>
+      </div>
+
+      <div class="education">
+
+        {education.map((edu) => (
+          <article class="education-item">
+
+            <div>
+              <h3>{edu.university}</h3>
+
+              <p>
+                {edu.degree}, {edu.field}
+              </p>
+            </div>
+
+            <span class="education-year">
+              {edu.dates}
+            </span>
+
+          </article>
+        ))}
+
+      </div>
+
+    </section>
+  )}
+
+
+  <!-- SKILLS -->
+
+  {skills.length > 0 && (
+    <section class="subsection">
+
+      <div class="subsection-heading">
+        <span>TOOLS & SKILLS</span>
+      </div>
+
+      <div class="skills">
+
+        {skills.map((skill) => (
+          <span class="skill">
+            {skill}
+          </span>
+        ))}
+
+      </div>
+
+    </section>
+  )}
+
+</div>
+
+<style>
+  .resume {
+    width: 100%;
+  }
+
+  /* -----------------------------------------
+     EMPTY
+  ----------------------------------------- */
+
+  .empty {
+    padding: 2rem 0;
+    color: #777;
+  }
+
+  .empty p {
+    margin: 0;
+  }
+
+  .empty code {
+    padding: 0.15rem 0.35rem;
+    background: #ebe8df;
+    border-radius: 4px;
+    font-size: 0.8rem;
+  }
+
+  /* -----------------------------------------
+     EXPERIENCE
+  ----------------------------------------- */
+
+  .experience {
+    border-top: 1px solid rgba(25, 25, 25, 0.15);
+  }
+
+  .job {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 1.5rem;
+    padding: 2.5rem 0;
+    border-bottom: 1px solid rgba(25, 25, 25, 0.15);
+  }
+
+  .job-marker {
+    padding-top: 0.25rem;
+  }
+
+  .job-marker span {
+    color: #999;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+
+  .job-content {
+    min-width: 0;
+  }
+
+  .job-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  .job h3 {
+    margin: 0;
+    font-family: Georgia, "Iowan Old Style", serif;
+    font-size: 1.7rem;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+
+  .company {
+    margin: 0.35rem 0 0;
+    color: #666;
+    font-size: 0.9rem;
+  }
+
+  .dates {
+    flex-shrink: 0;
+    padding-top: 0.25rem;
+    color: #888;
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+
+  .highlights {
+    max-width: 800px;
+    margin: 1.5rem 0 0;
+    padding-left: 1.2rem;
+    color: #555;
+  }
+
+  .highlights li {
+    margin-bottom: 0.65rem;
+    padding-left: 0.25rem;
+  }
+
+  .highlights li::marker {
+    color: #b7d934;
+  }
+
+  /* -----------------------------------------
+     SUBSECTIONS
+  ----------------------------------------- */
+
+  .subsection {
+    margin-top: 4rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(25, 25, 25, 0.15);
+  }
+
+  .subsection-heading {
+    margin-bottom: 1.5rem;
+  }
+
+  .subsection-heading span {
+    color: #777;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+  }
+
+  /* -----------------------------------------
+     EDUCATION
+  ----------------------------------------- */
+
+  .education {
+    border-top: 1px solid rgba(25, 25, 25, 0.1);
+  }
+
+  .education-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid rgba(25, 25, 25, 0.1);
+  }
+
+  .education-item h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .education-item p {
+    margin: 0.2rem 0 0;
+    color: #666;
+    font-size: 0.9rem;
+  }
+
+  .education-year {
+    flex-shrink: 0;
+    color: #888;
+    font-size: 0.8rem;
+  }
+
+  /* -----------------------------------------
+     SKILLS
+  ----------------------------------------- */
+
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+
+  .skill {
+    padding: 0.55rem 0.85rem;
+    border: 1px solid rgba(25, 25, 25, 0.2);
+    border-radius: 999px;
+    background: #fffdf8;
+    color: #333;
+    font-size: 0.8rem;
+    transition:
+      background 0.2s ease,
+      transform 0.2s ease;
+  }
+
+  .skill:hover {
+    background: #d9ff62;
+    transform: translateY(-2px);
+  }
+
+  /* -----------------------------------------
+     MOBILE
+  ----------------------------------------- */
+
+  @media (max-width: 650px) {
+    .job {
+      grid-template-columns: 35px 1fr;
+      gap: 0.75rem;
+      padding: 2rem 0;
+    }
+
+    .job-top {
+      display: block;
+    }
+
+    .dates {
+      margin-top: 0.5rem;
+    }
+
+    .job h3 {
+      font-size: 1.4rem;
+    }
+
+    .education-item {
+      display: block;
+    }
+
+    .education-year {
+      display: block;
+      margin-top: 0.4rem;
+    }
+  }
+</style>

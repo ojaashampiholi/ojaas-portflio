@@ -1,0 +1,2561 @@
+[
+  {
+    "type": "post",
+    "id": "7492304953819013120",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_ai-writes-the-design-doc-ai-writes-the-activity-7492304953819013120-HbmL",
+    "content": "“AI writes the design doc, AI writes the code, AI writes the unit tests and integration tests. AI also reviews the PR. So when does the software engineer come into the loop?”\n\nI got this question in my DMs today, and I think it points to a bigger shift in AI coding and software engineering.\n\nAI can generate code. But production engineering is more than code. Someone still needs to understand the system architecture, business context, security constraints, existing codebases, and why certain technical decisions were made.\n\nFor AI to truly do that, we’d need to give it access to a LOT of internal company knowledge. That creates two big problems:\n1. Security: How much proprietary information, secrets and architecture are we comfortable exposing?\n2. PII: How do we retrieve, use, redact and govern sensitive data correctly?\n\nAccording to me, the future software engineer isn’t the person writing every line of code. It’s the person deciding what the AI should know, what it can do, and whether its decisions are actually right.\n\nFor those building AI agents or AI-native engineering workflows: where do you think the human belongs?\n\nI’d love to hear from engineers, architects, AI researchers and security experts. Comment with your perspective, and share this with someone thinking about the future of software engineering.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1786304701285,
+      "date": "2026-08-09T19:45:01.285Z",
+      "postedAgoShort": "10h",
+      "postedAgoText": "10 hours ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQF_TRygrE3IuQ/feedshare-image-high-res/B4DZ_ns76VGkAU-/0/1786298744715?e=1787788800&v=beta&t=9e7Gdaz2q4jzMPTttFkBS98xJv6nXHTqWtnJ2OF5HB0",
+        "width": 1254,
+        "height": 1254
+      }
+    ],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_ai-writes-the-design-doc-ai-writes-the-activity-7492304953819013120-HbmL?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7492304953819013120",
+    "shareUrn": "urn:li:share:7492279972099751937",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7492279972099751937",
+    "engagement": {
+      "id": "7492304953819013120",
+      "likes": 3,
+      "comments": 5,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7489721954036338688",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_would-you-insure-someone-whose-job-could-activity-7489721954036338688-yCRy",
+    "content": "Would you insure someone whose job could be automated next year? I sat in on a conversation this weekend between a few Finance and Insurance decision-makers in South Mumbai and one point stuck with me.\n\nInsurers underwrite policies partly on income stability (both having it and being able to keep it). AI is starting to put both at risk for a growing number of professions.\n\nIf income stability itself becomes uncertain, what happens to how insurance is priced or who even qualifies?\n\nThe CXOs and VPs in that room didn't have a clean answer and neither do I. But I don't think this stays theoretical much longer. I'm curious how people closer to underwriting are thinking about this, is this already showing up in risk models?",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1785688866147,
+      "date": "2026-08-02T16:41:06.147Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_would-you-insure-someone-whose-job-could-activity-7489721954036338688-yCRy?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7489721954036338688",
+    "shareUrn": "urn:li:share:7489721953184985088",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7489721953184985088",
+    "engagement": {
+      "id": "7489721954036338688",
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7480587751650820096",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_everyones-talking-about-ai-agents-and-specifically-activity-7480587751650820096-L9x2",
+    "content": "Everyone's talking about AI Agents. And specifically in these steps - Build, Deploy, Give it tools, Let it browse the web, Connect it to your database.\n\nBut here's the question that kept me thinking.........How do all of these agents, tools, and systems actually communicate with each other?\n\nIt also reminded me of the early days of the internet. Before common standards, every application had its own way of talking to another. Integrations were product specific, custom, and very painful to maintain.\n\nThe web didn't become the web because websites got smarter. It became the web because everyone unanimously agreed on how to communicate and I think we're witnessing a very similar shift in Agentic AI.\n\nAs AI moves from \"answering questions\" to \"doing work,\" communication is becoming just as important as intelligence. We're starting to see open protocols emerge that define how AI agents: Use tools, Collaborate with other agents, Orchestrate complex workflows, and eventually discover and trust one another across networks.\n\nOver the next few posts, I'm going to dive into four protocols that are shaping this space:\nMCP (Connecting AI to tools and context), A2A (Enabling agent-to-agent collaboration), ACP (Orchestrating structured, long-running workflows), ANP (Laying the foundation for open networks of AI agents)\n\nIf you've followed me for a while, you know I genuinely enjoy breaking down complex technical concepts into something approachable. Open-source communities, blogs, and people willing to share their knowledge have taught me a lot throughout my career, and this series is my small way of giving back.\nAlso I'm still learning alongside everyone else, so I'd love this to be a conversation rather than a lecture.\n\nIf you're building with agentic AI, experimenting with these protocols, or have interesting ideas, nuances, or perspectives on where this ecosystem is heading, let's connect. I always enjoy discussing new technologies, challenging assumptions, and learning from other builders.\n\nNext up: Why MCP is quickly becoming the \"USB-C\" of Agentic AI. 🔌",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1783511102593,
+      "date": "2026-07-08T11:45:02.593Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQEgjE-kh0cs3w/feedshare-shrink_1280/B4DZ8.GDk1J4AM-/0/1783453203009?e=1787788800&v=beta&t=9wPCWbnt0hcZyfVbk3T9Ly3oZ9Kxb-B23qP29rOTOno",
+        "width": 997,
+        "height": 1577
+      }
+    ],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_everyones-talking-about-ai-agents-and-specifically-activity-7480587751650820096-L9x2?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7480587751650820096",
+    "shareUrn": "urn:li:share:7480344907094638593",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7480344907094638593",
+    "engagement": {
+      "id": "7480587751650820096",
+      "likes": 7,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7485117594107121664",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_agenticai-techtalks-artificialintelligence-activity-7485117594107121664-uh3E",
+    "content": "Imagine asking an AI to process a mortgage application.\n\nOne agent verifies your documents, second checks your credit history, third estimates risk and finally a human reviews the final decision.\n\nThese tasks don’t all happen at once. Some take seconds. Others take hours. Some even need human approval.\n\nSomeone has to keep track of what’s done, what’s waiting, and what comes next.\n\nThat’s where ACP (Agent Communication Protocol) comes in.\n\nThink of it as the project manager for AI systems. It helps agents exchange structured updates, manage long-running workflows, track task status, and keep everyone in sync even when multiple agents and humans are involved.\n\nNext up: ANP (Agent Network Protocol)—what happens when millions of AI agents, built by different companies, need to discover and trust each other?\n\nNote: Image generated using ChatGPT by OpenAI  \n\n#AgenticAI #TechTalks #ArtificialIntelligence #AIEngineering #MultiAgentSystems",
+    "contentAttributes": [
+      {
+        "start": 856,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/openai/",
+        "textLink": null,
+        "company": {
+          "id": "11130470",
+          "name": "OpenAI",
+          "linkedinUrl": "https://www.linkedin.com/company/openai/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1784591101195,
+      "date": "2026-07-20T23:45:01.195Z",
+      "postedAgoShort": "2w",
+      "postedAgoText": "2 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGPJV6buGzt3g/feedshare-image-high-res/B4DZ.A5mLwIIAY-/0/1784574010422?e=1787788800&v=beta&t=tnV0Pbln7hg4Zem8l2kCGiA8P-x0lSR5vNtnvV3WUyQ",
+        "width": 1536,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_agenticai-techtalks-artificialintelligence-activity-7485117594107121664-uh3E?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7485117594107121664",
+    "shareUrn": "urn:li:share:7485045915553169408",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7485045915553169408",
+    "engagement": {
+      "id": "7485117594107121664",
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "reactions": []
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7373173722171633664",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_over-the-weekend-i-noticed-a-nuanced-pattern-activity-7373173722171633664-fBp2",
+    "content": "Over the weekend, I noticed a nuanced pattern in conversations. Friends in industry spoke about hiring slowing down and Students I met said they’re struggling to find jobs. The gap between academia and industry isn’t new, but it does feel like it’s widening as time passes.\n\nIn my own career, I’ve rarely landed roles through cold applications. Almost every opportunity came through people I knew. And what’s mattered even more is that many of the relationships I built at work have lasted long after teams changed or companies restructured. Some of those colleagues became mentors, others turned into friends and together they’ve formed the network I’ve been able to lean on whenever I needed guidance or a push forward.\n\nHere’s what I’ve learned over the years:\n💡 𝘚𝘬𝘪𝘭𝘭𝘴 𝘨𝘦𝘵 𝘺𝘰𝘶 𝘪𝘯 𝘵𝘩𝘦 𝘳𝘰𝘰𝘮.\n🔑 𝘍𝘪𝘯𝘥 𝘨𝘰𝘰𝘥 𝘓𝘦𝘢𝘥𝘦𝘳𝘴 𝘢𝘯𝘥 𝘔𝘦𝘯𝘵𝘰𝘳𝘴 𝘢𝘯𝘥 𝘪𝘯𝘵𝘦𝘯𝘵𝘪𝘰𝘯𝘢𝘭𝘭𝘺 𝘣𝘶𝘪𝘭𝘥 𝘳𝘦𝘭𝘢𝘵𝘪𝘰𝘯𝘴𝘩𝘪𝘱𝘴 𝘵𝘩𝘢𝘵 𝘸𝘪𝘭𝘭 𝘬𝘦𝘦𝘱 𝘰𝘱𝘦𝘯𝘪𝘯𝘨 𝘥𝘰𝘰𝘳𝘴.\n🌉 𝘛𝘩𝘦 𝘣𝘰𝘯𝘥𝘴 𝘺𝘰𝘶 𝘣𝘶𝘪𝘭𝘥 𝘢𝘵 𝘸𝘰𝘳𝘬 𝘰𝘧𝘵𝘦𝘯 𝘮𝘢𝘵𝘵𝘦𝘳 𝘮𝘰𝘳𝘦 𝘵𝘩𝘢𝘯 𝘫𝘶𝘴𝘵 𝘣𝘦𝘪𝘯𝘨 𝘵𝘩𝘦 𝘴𝘮𝘢𝘳𝘵𝘦𝘴𝘵 𝘪𝘯 𝘺𝘰𝘶𝘳 𝘧𝘪𝘦𝘭𝘥.\n\nIf there’s one piece of advice I’d give to students and early professionals, it’s this: 𝒊𝒏𝒗𝒆𝒔𝒕 𝒊𝒏 𝒃𝒖𝒊𝒍𝒅𝒊𝒏𝒈 𝒓𝒆𝒍𝒂𝒕𝒊𝒐𝒏𝒔𝒉𝒊𝒑𝒔 𝒕𝒉𝒂𝒕 𝒍𝒂𝒔𝒕 𝒃𝒆𝒚𝒐𝒏𝒅 𝒕𝒉𝒆 𝒘𝒐𝒓𝒌𝒑𝒍𝒂𝒄𝒆. They might just become the bridge between where you are and where you want to go.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1757901602309,
+      "date": "2025-09-15T02:00:02.309Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGSZSHPqLHYKA/feedshare-image-high-res/B56ZlJxpT8HMAo-/0/1757879376295?e=1787788800&v=beta&t=wDowKk_aO2lIPt2Li9CAQbJbol6wCpmZddlwLd5LA9k",
+        "width": 1682,
+        "height": 838
+      }
+    ],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_over-the-weekend-i-noticed-a-nuanced-pattern-activity-7373173722171633664-fBp2?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7373173722171633664",
+    "shareUrn": "urn:li:share:7373080501932388353",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7373080501932388353",
+    "engagement": {
+      "id": "7373173722171633664",
+      "likes": 15,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 14
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7387235117850804224",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_ais-next-leap-wont-come-from-trillion-parameter-activity-7387235117850804224-1Juv",
+    "content": "AI’s next leap won’t come from trillion-parameter models. It’ll come from tiny ones that 𝒕𝒉𝒊𝒏𝒌 𝒕𝒘𝒊𝒄𝒆 🤔 \n\nRecursive architectures like 𝘏𝘙𝘔 𝘢𝘯𝘥 𝘛𝘙𝘔 are proving that intelligence isn’t about scale, rather it’s about reflection. These models don’t just compute; they reason over time.\n\nWelcome to the new phase of AI where we stop chasing size, and start chasing self-awareness. Read more below.....",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1761254100287,
+      "date": "2025-10-23T21:15:00.287Z",
+      "postedAgoShort": "9mo",
+      "postedAgoText": "9 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Why Small AI Models should learn to Think Deep",
+      "subtitle": "Ojaas Hampiholi",
+      "link": "https://www.linkedin.com/pulse/why-small-ai-models-should-learn-think-deep-ojaas-hampiholi-hhdmc?trackingId=GDFk9JeHGJLRIOj%2FdeESyQ%3D%3D",
+      "linkLabel": "Open article: Why Small AI Models should learn to Think Deep by Ojaas Hampiholi • 4 min read",
+      "description": "The Rise of Recursive IntelligenceFor years, the AI world has been obsessed with scale including but limited to more parameters, more GPUs, more data.",
+      "image": {
+        "url": "https://media.licdn.com/dms/image/v2/D5612AQG3ZX_oCSVA5w/article-cover_image-shrink_720_1280/B56ZoR8mvfIcAI-/0/1761237696006?e=1787788800&v=beta&t=jpgDbHLNKxRjdvGGTH1cqkNbDjzUwpVxg4xFqOZy0mE",
+        "width": 1024,
+        "height": 576
+      }
+    },
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_ais-next-leap-wont-come-from-trillion-parameter-activity-7387235117850804224-1Juv?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7387235117850804224",
+    "shareUrn": "urn:li:ugcPost:7387171562715537408",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7387171562715537408",
+    "engagement": {
+      "id": "7387171562715537408",
+      "likes": 10,
+      "comments": 1,
+      "shares": 4,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        },
+        {
+          "type": "INTEREST",
+          "count": 3
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7482014652726603776",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_agenticai-mcp-artificialintelligence-activity-7482014652726603776-scJ4",
+    "content": "Every AI company right now proudly says: \"We integrate with GitHub, Slack, Gmail, Notion, Jira...\"\nMe: \"Again?\" 😅\n\nBecause if every AI assistant is connecting to the same tools..........Why is everyone rebuilding the exact same integrations?\n\nImagine if every laptop came with its own charging cable.\nApple: \"Use ours.\"\nDell: \"Not compatible.\"\nLenovo: \"Nice charger... shame if it didn't fit.\"\n\nWe'd call that terrible design and until recently, AI wasn't much better. Every framework had its own way of talking to GitHub, databases, APIs, and every other tool under the sun.\n\nBuild it once, rewrite it everywhere and majorly maintain it forever. Then came MCP (Model Context Protocol).\n\nInstead of every AI application learning how every tool works, MCP gives them a common language. That's why people call MCP the USB-C of Agentic AI. It doe not make the models smarter, but it saves developers from collectively reinventing the same wheel over and over again.\n\nSometimes the biggest innovation isn't a smarter model. It's finally agreeing on how to talk.\n\nNext up: If MCP helps AI talk to tools, what happens when one AI agent needs help from another? That's where A2A enters the picture.\n\nHave you started experimenting with MCP, or are you still watching the ecosystem evolve?\n\nNote: Image generated using ChatGPT Model by OpenAI\n\n#AgenticAI #MCP #ArtificialIntelligence #AIEngineering",
+    "contentAttributes": [
+      {
+        "start": 1328,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/openai/",
+        "textLink": null,
+        "company": {
+          "id": "11130470",
+          "name": "OpenAI",
+          "linkedinUrl": "https://www.linkedin.com/company/openai/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1783851302320,
+      "date": "2026-07-12T10:15:02.320Z",
+      "postedAgoShort": "4w",
+      "postedAgoText": "0 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGqNw9Pjiyz7A/feedshare-image-high-res/B4DZ9VEbR4J8AY-/0/1783838651808?e=1787788800&v=beta&t=9ONHRUHTfiC_oFRwFzRq1XSao9TGZ4DZuGSwYpRYd2I",
+        "width": 1254,
+        "height": 1254
+      }
+    ],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_agenticai-mcp-artificialintelligence-activity-7482014652726603776-scJ4?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7482014652726603776",
+    "shareUrn": "urn:li:share:7481961594936107008",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7481961594936107008",
+    "engagement": {
+      "id": "7482014652726603776",
+      "likes": 7,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7381799308838227968",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_what-if-instead-of-training-a-model-activity-7381799308838227968-JkHB",
+    "content": "💡 What if, instead of training a model…......we could evolve one over generations?\n\nThat’s precisely the thought behind Darwin's evolution theory and also the premise behind Genetic Programming (GP) - a machine learning approach that doesn’t tune weights like neural networks, but grows its own logic. Think of it as natural progressive selection for algorithms:\n𝑹𝒂𝒏𝒅𝒐𝒎 𝒑𝒓𝒐𝒈𝒓𝒂𝒎𝒔 𝒂𝒓𝒆 𝒃𝒐𝒓𝒏 → 𝒕𝒉𝒆 𝒃𝒆𝒔𝒕 𝒔𝒖𝒓𝒗𝒊𝒗𝒆 → 𝒕𝒉𝒆𝒚 𝒓𝒆𝒑𝒓𝒐𝒅𝒖𝒄𝒆 → 𝒂𝒏𝒅 𝒐𝒗𝒆𝒓 𝒈𝒆𝒏𝒆𝒓𝒂𝒕𝒊𝒐𝒏𝒔, 𝒆𝒗𝒐𝒍𝒖𝒕𝒊𝒐𝒏 𝒄𝒓𝒂𝒇𝒕𝒔 𝒂 𝒘𝒐𝒓𝒌𝒊𝒏𝒈 𝒔𝒐𝒍𝒖𝒕𝒊𝒐𝒏.\n\nUnlike neural nets that rely on fixed architectures and gradient descent, GP literally writes executable code (𝑻𝒉𝒊𝒏𝒌: 𝘭𝘰𝘨𝘪𝘤𝘢𝘭 𝘳𝘶𝘭𝘦𝘴, 𝘦𝘲𝘶𝘢𝘵𝘪𝘰𝘯𝘴, 𝘦𝘷𝘦𝘯 𝘵𝘳𝘢𝘥𝘪𝘯𝘨 𝘴𝘵𝘳𝘢𝘵𝘦𝘨𝘪𝘦𝘴)\n\nAnd here’s the kicker which left me slightly astonished 👀: In large-scale financial studies, GP outperformed 9 popular ML models (including MLPs and SVMs) on risk-adjusted returns simply by evolving its own strategy trees.\n\nSo maybe the future of AI isn’t just about deeper networks, it’s about smarter evolution too. 🌱\n\nImagine debugging your model….....and it politely says \"𝘙𝘦𝘭𝘢𝘹, 𝘐’𝘷𝘦 𝘢𝘭𝘳𝘦𝘢𝘥𝘺 𝘳𝘦𝘸𝘳𝘪𝘵𝘵𝘦𝘯 𝘮𝘺𝘴𝘦𝘭𝘧\". That’s Genetic Programming for you - Evolution, but with an IDE.\n\n𝑰𝒎𝒂𝒈𝒆 𝑪𝒓𝒆𝒅𝒊𝒕𝒔 - Google AI Studio, Prompt by Ojaas Hampiholi",
+    "contentAttributes": [
+      {
+        "start": 1154,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/google/",
+        "textLink": null,
+        "company": {
+          "id": "1441",
+          "name": "Google",
+          "linkedinUrl": "https://www.linkedin.com/company/google/"
+        }
+      },
+      {
+        "start": 1182,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+          "firstName": "Ojaas",
+          "lastName": "Hampiholi",
+          "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi",
+          "publicIdentifier": "ojaashampiholi"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1759958102426,
+      "date": "2025-10-08T21:15:02.426Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGzMyek33d4UA/feedshare-image-high-res/B56ZnFQK31KIAo-/0/1759950977741?e=1787788800&v=beta&t=xtmQc75nwSnCqtt6REDuQ6rL-KfD4Plq6BdKgd4M2WY",
+        "width": 1024,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_what-if-instead-of-training-a-model-activity-7381799308838227968-JkHB?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7381799308838227968",
+    "shareUrn": "urn:li:share:7381769428297969664",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7381769428297969664",
+    "engagement": {
+      "id": "7381799308838227968",
+      "likes": 8,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7367045290794602496",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_reinforcementlearning-marketingai-customerjourney-activity-7367045290794602496-vDQX",
+    "content": "👉 𝗜𝗳 𝘀𝘂𝗽𝗲𝗿𝘃𝗶𝘀𝗲𝗱 𝗹𝗲𝗮𝗿𝗻𝗶𝗻𝗴 𝗮𝗹𝗿𝗲𝗮𝗱𝘆 𝗴𝗶𝘃𝗲𝘀 𝘂𝘀 𝗺𝗮𝗿𝗸𝗲𝘁𝗶𝗻𝗴 𝗽𝗿𝗼𝗽𝗲𝗻𝘀𝗶𝘁𝘆 𝘀𝗰𝗼𝗿𝗲𝘀, 𝘄𝗵𝘆 𝗲𝘃𝗲𝗻 𝗯𝗼𝘁𝗵𝗲𝗿 𝘄𝗶𝘁𝗵 𝗿𝗲𝗶𝗻𝗳𝗼𝗿𝗰𝗲𝗺𝗲𝗻𝘁 𝗹𝗲𝗮𝗿𝗻𝗶𝗻𝗴 (𝗥𝗟)?\n\nTurns out, supervised models just predict what might happen. RL goes further and learns what to do next.\n\nSupervised learning tells us: “𝘛𝘩𝘪𝘴 𝘶𝘴𝘦𝘳 𝘩𝘢𝘴 𝘢 70% 𝘤𝘩𝘢𝘯𝘤𝘦 𝘰𝘧 𝘣𝘶𝘺𝘪𝘯𝘨.”\nReinforcement learning (RL) says: “𝘏𝘦𝘳𝘦’𝘴 𝘵𝘩𝘦 𝘯𝘦𝘹𝘵 𝘣𝘦𝘴𝘵 𝘢𝘤𝘵𝘪𝘰𝘯 𝘵𝘰 𝘮𝘢𝘹𝘪𝘮𝘪𝘻𝘦 𝘵𝘩𝘦𝘪𝘳 𝘭𝘪𝘧𝘦𝘵𝘪𝘮𝘦 𝘷𝘢𝘭𝘶𝘦.”\n\nThat’s a massive shift: 𝘧𝘳𝘰𝘮 𝘴𝘵𝘢𝘵𝘪𝘤 𝘱𝘳𝘦𝘥𝘪𝘤𝘵𝘪𝘰𝘯𝘴 → 𝘢𝘥𝘢𝘱𝘵𝘪𝘷𝘦, 𝘫𝘰𝘶𝘳𝘯𝘦𝘺–𝘢𝘸𝘢𝘳𝘦 𝘥𝘦𝘤𝘪𝘴𝘪𝘰𝘯𝘴.\n\nNow I’m curious:\n🔹 Have you experimented with RL in marketing campaigns?\n🔹 What research papers, articles, or case studies shaped your understanding?\n🔹 And on the flip side, how would you feel about an algorithm continuously studying your behavior to optimize every nudge, discount, or ad you see?\n\nI’d love to hear your thoughts and experiences.🚀\n\n#ReinforcementLearning #MarketingAI #CustomerJourney #MachineLearning #Marketing",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1756440470408,
+      "date": "2025-08-29T04:07:50.408Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_reinforcementlearning-marketingai-customerjourney-activity-7367045290794602496-vDQX?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7367045290794602496",
+    "shareUrn": "urn:li:share:7367045290199015426",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7367045290199015426",
+    "engagement": {
+      "id": "7367045290794602496",
+      "likes": 6,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7361426362957492224",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_beamforming-audioai-soundengineering-activity-7361426362957492224-Z8lq",
+    "content": "🚀 𝐖𝐡𝐚𝐭 𝐢𝐟 𝐲𝐨𝐮𝐫 𝐬𝐩𝐞𝐚𝐤𝐞𝐫 𝐜𝐨𝐮𝐥𝐝 𝐚𝐢𝐦 𝐬𝐨𝐮𝐧𝐝 𝐥𝐢𝐤𝐞 𝐚 𝐬𝐧𝐢𝐩𝐞𝐫 𝐭𝐚𝐫𝐠𝐞𝐭𝐬 𝐚 𝐬𝐡𝐨𝐭?\n\nAfter deep-diving into ICA in my last article, I’m now exploring beamforming, which happens to be the tech that lets today’s soundbars throw audio exactly where they want it.\n\nThat “𝒇𝒐𝒐𝒕𝒔𝒕𝒆𝒑𝒔 𝒃𝒆𝒉𝒊𝒏𝒅 𝒚𝒐𝒖” moment in a Netflix thriller? Not magic and definitely not hidden speakers. 𝘐𝘵’𝘴 𝘵𝘩𝘦 𝘣𝘦𝘢𝘶𝘵𝘺 𝘰𝘧 𝘮𝘢𝘵𝘩, 𝘢𝘤𝘰𝘶𝘴𝘵𝘪𝘤𝘴, 𝘢𝘯𝘥 𝘢𝘭𝘨𝘰𝘳𝘪𝘵𝘩𝘮𝘴 𝘢𝘭𝘭 𝘤𝘰𝘮𝘣𝘪𝘯𝘦𝘥 𝘵𝘰 𝘴𝘩𝘢𝘱𝘦 𝘴𝘰𝘶𝘯𝘥 𝘪𝘯𝘵𝘰 3𝘋 𝘴𝘱𝘢𝘤𝘦. And while this seems too complicated to be implemented, I was out shopping over the weekend and was pleasantly surprised at the number of speaker options that provide the practical application from this concept!\n\nNext up in my Medium series: I’m tying Beamforming and Deep Learning for Audio Source Separation as they push sound tech even further, much beyond the scope of the easy and intuitive ICA Algorithm.\n\nComing out soon 📢 and I will notify everyone on here (𝘪𝘯 𝘤𝘢𝘴𝘦 𝘺𝘰𝘶'𝘳𝘦 𝘯𝘰𝘵 𝘢 𝘳𝘦𝘨𝘶𝘭𝘢𝘳 𝘵𝘰 𝘮𝘦𝘥𝘪𝘶𝘮 𝘧𝘰𝘳𝘶𝘮 𝘺𝘦𝘵!)\n\nIf you geek out on AI, Signal Processing, Audio, or Cinematic Sound from a single bar, follow me here & on Medium. Before heading out to dive back into the Audio domain, I would love to pose a question and know your thoughts:\n\n𝑾𝒉𝒆𝒓𝒆 𝒅𝒐 𝒚𝒐𝒖 𝒕𝒉𝒊𝒏𝒌 𝑨𝑰 + 𝑨𝒖𝒅𝒊𝒐 𝒊𝒔 𝒉𝒆𝒂𝒅𝒆𝒅 𝒏𝒆𝒙𝒕?👂\n\n🖊️ In case you missed the previous article: https://lnkd.in/d-4qVAvg\n\nPS - This image is my idea turned into a mockup (𝘣𝘦𝘤𝘢𝘶𝘴𝘦 𝘪𝘧 𝘐 𝘥𝘳𝘦𝘸 𝘪𝘵 𝘮𝘺𝘴𝘦𝘭𝘧, 𝘺𝘰𝘶’𝘥 𝘨𝘦𝘵 𝘴𝘵𝘪𝘤𝘬 𝘧𝘪𝘨𝘶𝘳𝘦𝘴 𝘢𝘯𝘥 𝘢 𝘴𝘢𝘥 𝘤𝘰𝘶𝘤𝘩!) OpenAI 𝒅𝒊𝒅 𝒕𝒉𝒆 𝒂𝒓𝒕. 𝑰 𝒋𝒖𝒔𝒕 𝒅𝒊𝒅 𝒕𝒉𝒆 𝒕𝒉𝒊𝒏𝒌𝒊𝒏𝒈!\n\n#Beamforming #AudioAI #SoundEngineering #DolbyAtmos #DeepLearning #GenAI #ML",
+    "contentAttributes": [
+      {
+        "start": 671,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/medium-com/",
+        "textLink": null,
+        "company": {
+          "id": "3039001",
+          "name": "Medium",
+          "linkedinUrl": "https://www.linkedin.com/company/medium-com/"
+        }
+      },
+      {
+        "start": 1281,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/d-4qVAvg"
+      },
+      {
+        "start": 1427,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/openai/",
+        "textLink": null,
+        "company": {
+          "id": "11130470",
+          "name": "OpenAI",
+          "linkedinUrl": "https://www.linkedin.com/company/openai/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1755100813617,
+      "date": "2025-08-13T16:00:13.617Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQGADPg23q-_pA/feedshare-image-high-res/B4DZikHJR1GsA0-/0/1755099997105?e=1787788800&v=beta&t=Sqf80Xw0PXZeQTWkA7pZMvFdG4G0XextvnGIpzIN2d0",
+        "width": 1536,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_beamforming-audioai-soundengineering-activity-7361426362957492224-Z8lq?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7361426362957492224",
+    "shareUrn": "urn:li:share:7361422941714051072",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7361422941714051072",
+    "engagement": {
+      "id": "7361426362957492224",
+      "likes": 3,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7369176125744283649",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_ever-tried-having-a-serious-conversation-activity-7369176125744283649-XeXY",
+    "content": "Ever tried having a serious conversation on Zoom while 𝘺𝘰𝘶𝘳 𝘯𝘦𝘪𝘨𝘩𝘣𝘰𝘳’𝘴 𝘥𝘰𝘨 𝘪𝘴 𝘢𝘶𝘥𝘪𝘵𝘪𝘰𝘯𝘪𝘯𝘨 𝘧𝘰𝘳 𝘈𝘮𝘦𝘳𝘪𝘤𝘢’𝘴 𝘎𝘰𝘵 𝘛𝘢𝘭𝘦𝘯𝘵 in the background? 🐕🎤\n\nYeah…. 𝘱𝘢𝘪𝘯𝘧𝘶𝘭\n\nNow imagine an AI that not only shuts the dog up (digitally of course!)… but also figures out what is it that you’re talking about in real-time.\n\nNoise suppression + topic modeling + reinforcement learning.\n\nSounds like sci-fi? It’s not.\n\n𝑴𝒐𝒓𝒆 𝒐𝒏 𝒕𝒉𝒊𝒔 𝒄𝒉𝒂𝒐𝒔 𝒔𝒐𝒐𝒏 👀",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1756948501049,
+      "date": "2025-09-04T01:15:01.049Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_ever-tried-having-a-serious-conversation-activity-7369176125744283649-XeXY?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7369176125744283649",
+    "shareUrn": "urn:li:share:7369099840313548800",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7369099840313548800",
+    "engagement": {
+      "id": "7369176125744283649",
+      "likes": 13,
+      "comments": 3,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 12
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7482580887226748928",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_agenticai-a2a-aiengineering-activity-7482580887226748928-xl1F",
+    "content": "Everyone seems obsessed with building one AI that can do everything and I’m not sure that’s the future (or should be ideally!)\n\nThink about planning a vacation. Would you rather have one person trying to book your flights, compare hotels, manage your calendar, estimate your budget, and plan your itinerary or a team of specialists, each great at one job?\n\nAI is moving in the same direction.\n\nYour travel assistant could ask:\n✈️ A Flight Agent for the best routes.\n🏨 A Hotel Agent for recommendations.\n📅 A Calendar Agent to find free dates.\n💳 A Finance Agent to estimate the cost.\n\nThen stitch everything together into one seamless answer.\n\nThat’s the idea behind A2A (Agent-to-Agent Protocol).\n\nInstead of building one giant agent, A2A gives specialized agents a standard way to discover each other, delegate work, exchange information, and collaborate. Ironically, the smartest AI might not be the one that knows everything, it might rather be the one that knows who to ask.\n\nAre you betting on one powerful agent or a team of specialized agents? I’d love to hear where you think the industry is headed.\n\nNext up: ACP (Agent Communication Protocol) because once multiple AI agents start working together, someone needs to keep the project organized.\n\nNote: Image generated using ChatGPT by OpenAI \n \n#AgenticAI #A2A #AIEngineering #ML #GenAI",
+    "contentAttributes": [
+      {
+        "start": 1293,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/openai/",
+        "textLink": null,
+        "company": {
+          "id": "11130470",
+          "name": "OpenAI",
+          "linkedinUrl": "https://www.linkedin.com/company/openai/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1783986303145,
+      "date": "2026-07-13T23:45:03.145Z",
+      "postedAgoShort": "3w",
+      "postedAgoText": "3 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFTM22lGMDF6g/feedshare-shrink_1280/B4DZ9c_CDVJAAU-/0/1783971455475?e=1787788800&v=beta&t=Qm-yATMzXvgrhUiAbqviPUMm1ZSZwDCeYPjwk0F9kIU",
+        "width": 1122,
+        "height": 1402
+      }
+    ],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_agenticai-a2a-aiengineering-activity-7482580887226748928-xl1F?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7482580887226748928",
+    "shareUrn": "urn:li:share:7482518615569854466",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7482518615569854466",
+    "engagement": {
+      "id": "7482580887226748928",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7364176481922527232",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_hiring-parttime-freelance-activity-7364176481922527232-61IL",
+    "content": "𝑵𝒐𝒕 𝒎𝒚 𝒖𝒔𝒖𝒂𝒍 𝒌𝒊𝒏𝒅 𝒐𝒇 𝒑𝒐𝒔𝒕, 𝒃𝒖𝒕 𝒎𝒂𝒌𝒊𝒏𝒈 𝒂𝒏 𝒆𝒙𝒄𝒆𝒑𝒕𝒊𝒐𝒏 𝒇𝒐𝒓 𝒇𝒓𝒊𝒆𝒏𝒅𝒔 𝒘𝒉𝒐 𝒂𝒓𝒆 𝒃𝒖𝒊𝒍𝒅𝒊𝒏𝒈 𝒔𝒐𝒎𝒆𝒕𝒉𝒊𝒏𝒈 𝒆𝒙𝒄𝒊𝒕𝒊𝒏𝒈 🚀\n\nThey’re looking for a freelance 𝐥𝐨𝐠𝐨 + 𝐛𝐚𝐧𝐧𝐞𝐫 𝐝𝐞𝐬𝐢𝐠𝐧𝐞𝐫 for their new startup. This will be their very first external collaboration, and knowing the founding team personally, I can vouch for them. They’re super collaborative and already have a strong long-term roadmap, so more design opportunities are likely to come up.\n\nIf you’re a designer (𝘰𝘳 𝘬𝘯𝘰𝘸 𝘰𝘯𝘦), this is your chance to get in early, check out the post below and get in touch.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1755756493073,
+      "date": "2025-08-21T06:08:13.073Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7364173587336876033",
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_hiring-parttime-freelance-activity-7364176481922527232-61IL?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7364176481922527232",
+    "shareUrn": "urn:li:share:7364176481373081604",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7364176481373081604",
+    "repost": {
+      "id": "7364173587336876033",
+      "linkedinUrl": "https://www.linkedin.com/posts/aimlever_hiring-parttime-freelance-activity-7364173587336876033-8eHq",
+      "content": "🔍 𝑳𝒐𝒐𝒌𝒊𝒏𝒈 𝒇𝒐𝒓 𝒂 𝑭𝒓𝒆𝒆𝒍𝒂𝒏𝒄𝒆 𝑳𝒐𝒈𝒐 & 𝑩𝒂𝒏𝒏𝒆𝒓 𝑫𝒆𝒔𝒊𝒈𝒏𝒆𝒓\n\nWe are looking to collaborate with a creative freelance designer who can help me design a logo for our company and also assist with banner design.\n\n📌 This will be a one-time project (𝘧𝘰𝘳 𝘯𝘰𝘸).\n💰 Happy to pay for quality work, but will need quotes and proof of past work before finalizing.\n🌍 While our preference is for designers in Mumbai (𝘦𝘢𝘴𝘪𝘦𝘳 𝘵𝘰 𝘴𝘺𝘯𝘤 𝘶𝘱), we would be open to remote collaborations too.\n👉 You’ll be our very first external hire, which means not just bragging rights, but also Special Discounts on our services when you need them.\n\nIf you (𝐨𝐫 𝐬𝐨𝐦𝐞𝐨𝐧𝐞 𝐲𝐨𝐮 𝐤𝐧𝐨𝐰) is interested, please drop your portfolio link in the comments or DM us .\n\nExcited to connect with talented folks and get this rolling! 🚀\n\n#hiring #parttime #freelance #freelancer #logo #designer #creative",
+      "contentAttributes": [],
+      "author": {
+        "id": "108100242",
+        "universalName": "aimlever",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "AIMLever",
+        "linkedinUrl": "https://www.linkedin.com/company/aimlever/posts",
+        "info": "34 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D560BAQE-n9ntCMNsjw/company-logo_400_400/B56ZkQ1u9tHIAY-/0/1756924146508/aimlever_logo?e=1787788800&v=beta&t=3Q5OxKH7oSj6TNDBGZU6kKKvVOCBxcekrY7_jBt3Mdw",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "108100242",
+        "companyId": "108100242"
+      },
+      "postedAt": {
+        "timestamp": 1755755802950,
+        "date": "2025-08-21T05:56:42.950Z",
+        "postedAgoShort": "11mo",
+        "postedAgoText": "11 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "socialContent": {
+        "hideCommentsCount": false,
+        "hideReactionsCount": false,
+        "hideSocialActivityCounts": false,
+        "hideShareAction": false,
+        "hideSendAction": false,
+        "hideRepostsCount": false,
+        "hideViewsCount": false,
+        "trustInterventionBanner": null,
+        "hideReactAction": false,
+        "hideCommentAction": false,
+        "shareUrl": "https://www.linkedin.com/posts/aimlever_hiring-parttime-freelance-activity-7364173587336876033-8eHq?",
+        "showContributionExperience": false,
+        "showSocialDetail": true
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7364173587336876033",
+      "shareUrn": "urn:li:share:7364173585935974400",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7364173585935974400",
+      "engagement": null
+    },
+    "engagement": {
+      "id": "7364176481922527232",
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7488560287500070912",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_need-some-advice-from-folks-whove-built-activity-7488560287500070912-pEwr",
+    "content": "Need some advice from folks who’ve built production RAG systems. I’m integrating Upstash Vector into a project and can’t decide whether to use the Python SDK or interact with the REST API directly.\n\nThe app will build a vector database, upsert embeddings, and perform semantic search as part of a RAG pipeline.\n\nFor those who’ve gone down this path:\n\n* What made you choose one over the other?\n* Any pitfalls around performance, reliability, debugging, or deployment?\n* Is there anything you wish you knew before making the decision?\n\nWould love to learn from your experience before I lock in the architecture. Thanks!",
+    "contentAttributes": [
+      {
+        "start": 81,
+        "length": 7,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/upstash/",
+        "textLink": null,
+        "company": {
+          "id": "79847429",
+          "name": "Upstash",
+          "linkedinUrl": "https://www.linkedin.com/company/upstash/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1785411903262,
+      "date": "2026-07-30T11:45:03.262Z",
+      "postedAgoShort": "1w",
+      "postedAgoText": "1 week ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_need-some-advice-from-folks-whove-built-activity-7488560287500070912-pEwr?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7488560287500070912",
+    "shareUrn": "urn:li:share:7488526736167702528",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7488526736167702528",
+    "engagement": {
+      "id": "7488560287500070912",
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7491791570124529664",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_met-a-bunch-of-college-students-this-morning-activity-7491791570124529664-X4qe",
+    "content": "Met a bunch of college students this morning as part of a panel discussion on AI: How it boomed, where the industry is headed, and what they should be preparing for. There were some great questions, but one genuinely left me stuck:\n\n“If AI can teach me anything, in a structured and personalised way, what’s the need for school or college anymore?”\n\nI don’t think I have the perfect answer yet. But after spending years around AI, one thing I’ve realised is that AI can help you learn, but it can’t always tell you what you should learn, how deep to go, or why it matters. That’s where teachers, mentors and experienced people still matter.\n\nMaybe the future of education isn’t AI versus teachers. Maybe it’s AI making learning better, while humans provide the direction.\n\nA lot of students today were also looking for mentors and people they could reach out to. If you’re open to mentoring students exploring AI, or know someone who is, please drop their name in the comments.\n\nA quick shout out to a few people from my network who actively take on role as mentors - Ojaas Hampiholi Shubham Safaya Ajinkya Pawale Chakri Nara Yashu Dhatrika Aastha Hurkat",
+    "contentAttributes": [
+      {
+        "start": 1068,
+        "length": 15,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+          "firstName": "Ojaas",
+          "lastName": "Hampiholi",
+          "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi",
+          "publicIdentifier": "ojaashampiholi"
+        }
+      },
+      {
+        "start": 1084,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAACEj2DcBrsB8dV7KsCYbsIJO4FsHXmEvoQE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAACEj2DcBrsB8dV7KsCYbsIJO4FsHXmEvoQE",
+          "firstName": "Shubham",
+          "lastName": "Safaya",
+          "linkedinUrl": "https://www.linkedin.com/in/shubham-safaya",
+          "publicIdentifier": "shubham-safaya"
+        }
+      },
+      {
+        "start": 1099,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAB7_tWcBcxSOWGCvAVOUcVd-MUyOxBzbnsQ",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAB7_tWcBcxSOWGCvAVOUcVd-MUyOxBzbnsQ",
+          "firstName": "Ajinkya",
+          "lastName": "Pawale",
+          "linkedinUrl": "https://www.linkedin.com/in/ajinkya-pawale",
+          "publicIdentifier": "ajinkya-pawale"
+        }
+      },
+      {
+        "start": 1126,
+        "length": 14,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAA0-TY0BDv-MJy_CdaFi7T2QI8sOChKE_M4",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAA0-TY0BDv-MJy_CdaFi7T2QI8sOChKE_M4",
+          "firstName": "Yashu",
+          "lastName": "Dhatrika",
+          "linkedinUrl": "https://www.linkedin.com/in/yashudhatrika",
+          "publicIdentifier": "yashudhatrika"
+        }
+      },
+      {
+        "start": 1141,
+        "length": 13,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAB2mkIABmnnkz8fZe6PdYE1uxmJTFWlvMVY",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAB2mkIABmnnkz8fZe6PdYE1uxmJTFWlvMVY",
+          "firstName": "Aastha",
+          "lastName": "Hurkat",
+          "linkedinUrl": "https://www.linkedin.com/in/aasthahurkat",
+          "publicIdentifier": "aasthahurkat"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1786182301074,
+      "date": "2026-08-08T09:45:01.074Z",
+      "postedAgoShort": "1d",
+      "postedAgoText": "1 day ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_met-a-bunch-of-college-students-this-morning-activity-7491791570124529664-X4qe?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7491791570124529664",
+    "shareUrn": "urn:li:share:7491787108219691008",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7491787108219691008",
+    "engagement": {
+      "id": "7491791570124529664",
+      "likes": 10,
+      "comments": 2,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 6
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 3
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7381051880593903616",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_%F0%9D%90%96%F0%9D%90%A1%F0%9D%90%9E%F0%9D%90%A7-%F0%9D%90%80%F0%9D%90%88-%F0%9D%90%A6%F0%9D%90%9E%F0%9D%90%9E%F0%9D%90%AD%F0%9D%90%AC-%F0%9D%90%91%F0%9D%90%8E%F0%9D%90%88-%F0%9D%92%82%F0%9D%92%8F%F0%9D%92%85-activity-7381051880593903616-cnc-",
+    "content": "🚀 𝐖𝐡𝐞𝐧 𝐀𝐈 𝐦𝐞𝐞𝐭𝐬 𝐑𝐎𝐈 (𝒂𝒏𝒅 𝒂 𝒓𝒐𝒐𝒎 𝒇𝒖𝒍𝒍 𝒐𝒇 𝒑𝒆𝒐𝒑𝒍𝒆 𝒘𝒉𝒐 𝒂𝒄𝒕𝒖𝒂𝒍𝒍𝒚 𝒄𝒂𝒓𝒆 𝒂𝒃𝒐𝒖𝒕 𝒃𝒐𝒕𝒉)\n\nLast week, I was invited to and attended the The Economic Times Insights - AI Summit 2025 in Mumbai (𝘛𝘩𝘢𝘯𝘬𝘴 𝘵𝘰 Sudeep Rogay) and it was electric. Thanks but no thanks to the buzzwords (𝘸𝘦’𝘷𝘦 𝘢𝘭𝘭 𝘩𝘢𝘥 𝘦𝘯𝘰𝘶𝘨𝘩 𝘰𝘧 “𝘎𝘦𝘯𝘈𝘐 𝘳𝘦𝘷𝘰𝘭𝘶𝘵𝘪𝘰𝘯” 𝘴𝘭𝘪𝘥𝘦𝘴 😅) but the conversations finally got real.\n\nWe talked about:\n 💰 Measuring ROI in AI by moving beyond “Model Accuracy” to Business Accuracy.\n 🔐 Balancing Data Privacy and Production-scale Deployment.\n 🇮🇳 And India’s massive potential to lead as both a Market and Research Hub for AI.\n\nWas proud to be invited to a gathering of pioneers within the field (𝘋𝘢𝘵𝘢 𝘚𝘤𝘪𝘦𝘯𝘵𝘪𝘴𝘵𝘴 𝘢𝘭𝘭 𝘵𝘩𝘦 𝘸𝘢𝘺 𝘵𝘰 𝘊𝘟𝘖𝘴) and even prouder to see how well thought out the sessions were. I specifically enjoyed the keynote discussion around \"AI vs Humans\" and listening to Dr. Alpan Raval present his views on how AI complements rather than replacing human intervention in the workplace. Another highlight of the day was \"Algorithms and Autonomy\" based on Agentic AI Systems - Architecture, Advantages and Limitations where my thoughts resonated highly with Mr. Abhishek Farkade who spoke about prioritizing and maintaining Customer Trust above all else!\n\nThe best part? Those hallway chats that start with “𝘞𝘩𝘢𝘵 𝘪𝘧 𝘸𝘦 𝘫𝘶𝘴𝘵 𝘣𝘶𝘪𝘭𝘵 𝘵𝘩𝘪𝘴 𝘰𝘶𝘳𝘴𝘦𝘭𝘷𝘦𝘴?” and end with a new connection, a new idea, and in some cases, a new collaboration brewing. ☕\n\nMy biggest takeaway:\n“The future of AI belongs to those who can make it Useful, Ethical, and Profitable - all at once.”",
+    "contentAttributes": [
+      {
+        "start": 123,
+        "length": 18,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/economictimes/",
+        "textLink": null,
+        "company": {
+          "id": "3968",
+          "name": "The Economic Times",
+          "linkedinUrl": "https://www.linkedin.com/company/economictimes/"
+        }
+      },
+      {
+        "start": 189,
+        "length": 12,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAADd_U78BLzCj8hhA2Vcxwvw4D95VsnoTt-U",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAADd_U78BLzCj8hhA2Vcxwvw4D95VsnoTt-U",
+          "firstName": "Sudeep",
+          "lastName": "Rogay",
+          "linkedinUrl": "https://www.linkedin.com/in/sudeep-rogay-0539a221b",
+          "publicIdentifier": "sudeep-rogay-0539a221b"
+        }
+      },
+      {
+        "start": 856,
+        "length": 11,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAABiCnoBs54KGInJE75SPAVmMkylvQaEtqE",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAABiCnoBs54KGInJE75SPAVmMkylvQaEtqE",
+          "firstName": "Alpan",
+          "lastName": "Raval",
+          "linkedinUrl": "https://www.linkedin.com/in/alpan-raval-36219a2",
+          "publicIdentifier": "alpan-raval-36219a2"
+        }
+      },
+      {
+        "start": 1141,
+        "length": 16,
+        "type": "PROFILE_MENTION",
+        "hyperlink": "https://www.linkedin.com/in/ACoAAAFRo3cB_6lRL6SRtR_hOt3onh2Z-sxk2k0",
+        "textLink": null,
+        "profile": {
+          "id": "ACoAAAFRo3cB_6lRL6SRtR_hOt3onh2Z-sxk2k0",
+          "firstName": "Abhishek",
+          "lastName": "Farkade",
+          "linkedinUrl": "https://www.linkedin.com/in/abhishekfarkade",
+          "publicIdentifier": "abhishekfarkade"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1759779901646,
+      "date": "2025-10-06T19:45:01.646Z",
+      "postedAgoShort": "10mo",
+      "postedAgoText": "10 months ago • Edited • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGMSjomSvAYHA/feedshare-shrink_1280/B56Zm6pVFZHkAs-/0/1759773074033?e=1787788800&v=beta&t=VeaIbylqKSUyr3NCs8A7PhZ48blRDCNiUZz4889Fg4Q",
+        "width": 1280,
+        "height": 1706
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQGESdnWYG5Y7w/feedshare-shrink_1280/B56Zm6pVFKJ4Aw-/0/1759773064584?e=1787788800&v=beta&t=qLPC1Oed6vJ8rmO7ypZjl427MNOx0xwm7Is7v_-2LCY",
+        "width": 1280,
+        "height": 1706
+      },
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D5622AQHBHy3P9DbHFQ/feedshare-shrink_1280/B56Zm6pU8MKEAw-/0/1759773023619?e=1787788800&v=beta&t=Z7COJqTupA3lsYguJrOIve124nBBGI05OWzCx0hPJmg",
+        "width": 1179,
+        "height": 2096
+      }
+    ],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_%F0%9D%90%96%F0%9D%90%A1%F0%9D%90%9E%F0%9D%90%A7-%F0%9D%90%80%F0%9D%90%88-%F0%9D%90%A6%F0%9D%90%9E%F0%9D%90%9E%F0%9D%90%AD%F0%9D%90%AC-%F0%9D%90%91%F0%9D%90%8E%F0%9D%90%88-%F0%9D%92%82%F0%9D%92%8F%F0%9D%92%85-activity-7381051880593903616-cnc-?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7381051880593903616",
+    "shareUrn": "urn:li:ugcPost:7381023251273207808",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7381023251273207808",
+    "engagement": {
+      "id": "7381023251273207808",
+      "likes": 56,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 52
+        },
+        {
+          "type": "PRAISE",
+          "count": 4
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7440132619503149057",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_while-i-have-always-being-a-staunch-advocate-activity-7440132619503149057-1eQr",
+    "content": "While I have always being a staunch advocate of AI Applications to Marketing and these days everyone’s selling AI as the ultimate marketing unlock. The research says….........we are not there yet! AI does not just make you faster, it makes you very generic and similar.\n\nStudies show AI-assisted teams generate less diverse ideas and thus creativity starts converging, ~95% of AI projects show negligible measurable ROI (mostly resources, data and workflow issues) and ~62% of campaigns show significant increase in bias in audience targeting. And when companies go all-in on automation, customer experience actually seems to drop based on industry metrics as well as anecdotal customer feedbacks.\n\nSo here is the uncomfortable truth as of today:\n𝘈𝘐 𝘪𝘴 𝘨𝘳𝘦𝘢𝘵 𝘢𝘵 𝘰𝘱𝘵𝘪𝘮𝘪𝘻𝘪𝘯𝘨 𝘸𝘩𝘢𝘵 𝘢𝘭𝘳𝘦𝘢𝘥𝘺 𝘦𝘹𝘪𝘴𝘵𝘴. 𝘉𝘶𝘵 𝘮𝘢𝘳𝘬𝘦𝘵𝘪𝘯𝘨 𝘪𝘴𝘯’𝘵 𝘫𝘶𝘴𝘵 𝘢𝘣𝘰𝘶𝘵 𝘖𝘱𝘵𝘪𝘮𝘪𝘻𝘢𝘵𝘪𝘰𝘯𝘴, 𝘪𝘵’𝘴 𝘢𝘭𝘭 𝘢𝘣𝘰𝘶𝘵 𝘵𝘩𝘦 𝘗𝘦𝘳𝘴𝘰𝘯𝘢𝘭𝘪𝘻𝘢𝘵𝘪𝘰𝘯, 𝘐𝘯𝘵𝘶𝘪𝘵𝘪𝘰𝘯, 𝘛𝘪𝘮𝘪𝘯𝘨, 𝘢𝘯𝘥 𝘛𝘢𝘴𝘵𝘦.\n\nSo here’s my closing thought for everyone to ponder:\nShould we still be trying to force generic AI Models into marketing or is it time we build specialized AI Infrastructure that actually understands marketing and enhances it?",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1773865847469,
+      "date": "2026-03-18T20:30:47.469Z",
+      "postedAgoShort": "4mo",
+      "postedAgoText": "4 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_while-i-have-always-being-a-staunch-advocate-activity-7440132619503149057-1eQr?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7440132619503149057",
+    "shareUrn": "urn:li:share:7440127701690081280",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7440127701690081280",
+    "engagement": {
+      "id": "7440132619503149057",
+      "likes": 16,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 14
+        },
+        {
+          "type": "INTEREST",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7358576287210225665",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_quantum-neural-networks-exhibit-resilience-activity-7358576287210225665-RuNK",
+    "content": "𝑬𝒗𝒆𝒓 𝒔𝒆𝒆𝒏 𝒂𝒏 𝑴𝑳 𝒎𝒐𝒅𝒆𝒍 𝒓𝒆𝒇𝒖𝒔𝒆 𝒕𝒐 𝒃𝒓𝒆𝒂𝒌 𝒆𝒗𝒆𝒏 𝒘𝒉𝒆𝒏 𝒚𝒐𝒖 𝒕𝒉𝒓𝒐𝒘 𝒄𝒐𝒓𝒓𝒖𝒑𝒕𝒆𝒅 𝒅𝒂𝒕𝒂 𝒂𝒕 𝒊𝒕?\n\nQuantum neural networks are doing exactly that: holding their ground and still learning. Not just because they’re quantum (𝘸𝘩𝘪𝘤𝘩 𝘢𝘭𝘳𝘦𝘢𝘥𝘺 𝘴𝘰𝘶𝘯𝘥𝘴 𝘤𝘰𝘰𝘭), but because they combine quantum parallelism with good ol’ classical error correction.\n\nClassical models accommodate all data points leading to a gradual erosion of their ability to generalize well with changing data scenarios making them susceptible to noise. Quantum models exhibit robust generalization capabilities while maintaining a clear decision boundary and properly classifying majority of the points. Think of it like a GPS that can fix itself when the map's wrong; not just reroute, but learn from the mistake and get better next time.\n\nThat kind of robustness could seriously change how we think about AI in high-stakes systems like medical imaging, finance, logistics, or even autonomous vehicles. The fact that quantum networks can adapt this way in the real world noise data scenarios opens up a new frontier: 𝐰𝐡𝐚𝐭 𝐡𝐚𝐩𝐩𝐞𝐧𝐬 𝐰𝐡𝐞𝐧 𝐲𝐨𝐮𝐫 𝐦𝐨𝐝𝐞𝐥 𝐝𝐨𝐞𝐬𝐧’𝐭 𝐣𝐮𝐬𝐭 𝐥𝐞𝐚𝐫𝐧, 𝐛𝐮𝐭 𝐡𝐞𝐚𝐥𝐬?\n\nWould love to hear from others tinkering with quantum or robust ML. There are 2 questions that I would like to pose here:\n1. What’s the wildest (𝘰𝘳 𝘮𝘰𝘴𝘵 𝘱𝘳𝘢𝘤𝘵𝘪𝘤𝘢𝘭) use case you see in the next 5 years?\n2. Also, are there any resources that come highly recommended to learn more around this topic?\n\nHere’s the article I was reading: https://lnkd.in/grEG3zZ8\n\n#QuantumAI #MachineLearning #AIResilience #DataCorruption #DeepLearning",
+    "contentAttributes": [
+      {
+        "start": 1451,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/grEG3zZ8"
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1754421302607,
+      "date": "2025-08-05T19:15:02.607Z",
+      "postedAgoShort": "1yr",
+      "postedAgoText": "1 year ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "Quantum Neural Networks Exhibit Resilience to Data Corruption, Unlike Classical Models",
+      "subtitle": "quantumzeitgeist.com",
+      "link": "https://quantumzeitgeist.com/quantum-neural-networks-exhibit-resilience-to-data-corruption-unlike-classical-models/",
+      "linkLabel": "Open article: Quantum Neural Networks Exhibit Resilience to Data Corruption, Unlike Classical Models by quantumzeitgeist.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D4E27AQH3Lz2_T8iDEw/articleshare-shrink_1280_800/B4EZh6g1u6HoAQ-/0/1754402086243?e=1786946400&v=beta&t=0Knic2YmaeiphDaZr9z0CDwlwJHTf1W4PiKAmcpQhFc",
+        "width": 1280,
+        "height": 698
+      }
+    },
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_quantum-neural-networks-exhibit-resilience-activity-7358576287210225665-RuNK?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7358576287210225665",
+    "shareUrn": "urn:li:share:7358557657135243264",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7358557657135243264",
+    "engagement": {
+      "id": "7358576287210225665",
+      "likes": 15,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 13
+        },
+        {
+          "type": "INTEREST",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7370074557015236608",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_ever-tried-having-a-serious-conversation-activity-7370074557015236608-dsMr",
+    "content": "How can an AI system both silence your neighbor’s dog 🐕 and understand what you’re saying on an online call… in real time?\n\nI spoke about there being some smart ways to do this and that’s where reinforcement learning (RL) comes in. Instead of just applying static filters, RL treats the whole problem as a sequence of decisions:\n\n🎧 Step 1 - Noise Suppression\n\t•\tThe system gets raw audio → separates “speech” from “noise.”\n\t•\tAn RL agent learns which transformations preserve your voice and suppress distractions best.\n\t•\tReward signal = clarity (low distortion of speech + high reduction of noise).\n\n🧠 Step 2 - Real-time Topic Modeling\n\t•\tThe cleaned-up transcript flows into a lightweight NLP model.\n\t•\tRL optimizes which topics/keywords to highlight as the conversation unfolds.\n\t•\tReward signal = coherence + alignment with human feedback (did the AI capture the right theme?).\n\n⚡ Step 3 - Continuous Adaptation\n\t•\tEvery call provides feedback: “Was this noise actually important?” (think keyboard clicks vs. someone calling your name).\n\t•\tRL agents adjust policies over time, personalizing the system to your environment and conversation style.\n\nSystem architecture in brief:\n\t1.\tInput layer - Multi-channel audio capture.\n\t2.\tNoise Suppression Module (RL-enhanced signal separation).\n\t3.\tSpeech Recognition + Transcript Generator.\n\t4.\tTopic Modeling Module (RL fine-tunes what’s relevant in real time).\n\t5.\tFeedback Loop (user + quality metrics → reward signals).\n\t6.\tOutput Layer - Clear audio + contextual transcript + smart summaries.\n\nSo instead of being a “𝘴𝘵𝘢𝘵𝘪𝘤 𝘧𝘪𝘭𝘵𝘦𝘳” this becomes an 𝙖𝙙𝙖𝙥𝙩𝙞𝙫𝙚 𝙘𝙤𝙢𝙢𝙪𝙣𝙞𝙘𝙖𝙩𝙞𝙤𝙣 𝙖𝙜𝙚𝙣𝙩 that in theory:\n\t•\tLearns your environment.\n\t•\tLearns your context.\n\t•\tKeeps improving with every call.\n\nThat’s how RL takes us from “𝗺𝘂𝘁𝗶𝗻𝗴 𝘁𝗵𝗲 𝗱𝗼𝗴” to AI that actually understands the meeting.",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1757162703756,
+      "date": "2025-09-06T12:45:03.756Z",
+      "postedAgoShort": "11mo",
+      "postedAgoText": "11 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7369176125744283649",
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_ever-tried-having-a-serious-conversation-activity-7370074557015236608-dsMr?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7370074557015236608",
+    "shareUrn": "urn:li:share:7369981222200012800",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7369981222200012800",
+    "repost": {
+      "id": "7369176125744283649",
+      "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_ever-tried-having-a-serious-conversation-activity-7369176125744283649-XeXY",
+      "content": "Ever tried having a serious conversation on Zoom while 𝘺𝘰𝘶𝘳 𝘯𝘦𝘪𝘨𝘩𝘣𝘰𝘳’𝘴 𝘥𝘰𝘨 𝘪𝘴 𝘢𝘶𝘥𝘪𝘵𝘪𝘰𝘯𝘪𝘯𝘨 𝘧𝘰𝘳 𝘈𝘮𝘦𝘳𝘪𝘤𝘢’𝘴 𝘎𝘰𝘵 𝘛𝘢𝘭𝘦𝘯𝘵 in the background? 🐕🎤\n\nYeah…. 𝘱𝘢𝘪𝘯𝘧𝘶𝘭\n\nNow imagine an AI that not only shuts the dog up (digitally of course!)… but also figures out what is it that you’re talking about in real-time.\n\nNoise suppression + topic modeling + reinforcement learning.\n\nSounds like sci-fi? It’s not.\n\n𝑴𝒐𝒓𝒆 𝒐𝒏 𝒕𝒉𝒊𝒔 𝒄𝒉𝒂𝒐𝒔 𝒔𝒐𝒐𝒏 👀",
+      "contentAttributes": [],
+      "author": {
+        "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+        "universalName": null,
+        "publicIdentifier": "ojaashampiholi",
+        "type": "profile",
+        "name": "Ojaas Hampiholi",
+        "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+        "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "759407036",
+        "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+      },
+      "postedAt": {
+        "timestamp": 1756948501049,
+        "date": "2025-09-04T01:15:01.049Z",
+        "postedAgoShort": "11mo",
+        "postedAgoText": "11 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "socialContent": {
+        "hideCommentsCount": false,
+        "hideReactionsCount": false,
+        "hideSocialActivityCounts": false,
+        "hideShareAction": false,
+        "hideSendAction": false,
+        "hideRepostsCount": false,
+        "hideViewsCount": false,
+        "trustInterventionBanner": null,
+        "hideReactAction": false,
+        "hideCommentAction": false,
+        "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_ever-tried-having-a-serious-conversation-activity-7369176125744283649-XeXY?",
+        "showContributionExperience": false,
+        "showSocialDetail": true
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7369176125744283649",
+      "shareUrn": "urn:li:share:7369099840313548800",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7369099840313548800",
+      "engagement": null
+    },
+    "engagement": {
+      "id": "7370074557015236608",
+      "likes": 5,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 5
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7458308441313431552",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_startups-need-ai-partners-that-can-actually-activity-7458308441313431552-LCqm",
+    "content": "I’ve been in touch with the team behind this initiative for a while now and can genuinely vouch for the quality of work and depth of expertise they bring. What stands out most is how proactive the team including strong communication, fast execution, and a clear focus on making projects successful. This is also the first time they’re actively opening up to work with more external clients and startups, which makes it a great opportunity for growing companies looking for practical AI and data science consulting support.\n\nIf anyone in my network is exploring projects within Data Science, ML, NLP, LLMs, or Agentic AI, feel free to reach out to the team at AIMLever directly, or DM me and I’d be happy to make an introduction.",
+    "contentAttributes": [
+      {
+        "start": 659,
+        "length": 8,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/aimlever/",
+        "textLink": null,
+        "company": {
+          "id": "108100242",
+          "name": "AIMLever",
+          "linkedinUrl": "https://www.linkedin.com/company/aimlever/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1778199301079,
+      "date": "2026-05-08T00:15:01.079Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7458222128337813505",
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_startups-need-ai-partners-that-can-actually-activity-7458308441313431552-LCqm?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7458308441313431552",
+    "shareUrn": "urn:li:share:7458223884434112512",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7458223884434112512",
+    "repost": {
+      "id": "7458222128337813505",
+      "linkedinUrl": "https://www.linkedin.com/posts/aimlever_startups-need-ai-partners-that-can-actually-activity-7458222128337813505-wgQC",
+      "content": "Startups need AI partners that can actually execute and not just advise. We’re actively working with startups and growing companies to build practical AI and data-driven solutions across:\n• Data Science\n• Machine Learning\n• NLP\n• LLM Applications\n• Agentic AI\n\nOur team brings an average of 15 years of industry experience across large-scale enterprise systems and multi-million dollar firms, while working with the speed and flexibility smaller companies need.\n\nOver the last year, we’ve already delivered 2 successful consulting projects for growing businesses. We work remotely and can also conduct on-site visits across the US, India, and the UK.\n\nIf your company is looking for hands-on AI consulting support, reach out to us and we’d love to be a part of the shared journey towards success. \n\nAlso feel free to reach out to us if you are looking for interesting projects to work on either in a full time, part time or a consulting capacity and we will be happy to  explore the scope further with you.",
+      "contentAttributes": [],
+      "author": {
+        "id": "108100242",
+        "universalName": "aimlever",
+        "publicIdentifier": null,
+        "type": "company",
+        "name": "AIMLever",
+        "linkedinUrl": "https://www.linkedin.com/company/aimlever/posts",
+        "info": "34 followers",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D560BAQE-n9ntCMNsjw/company-logo_400_400/B56ZkQ1u9tHIAY-/0/1756924146508/aimlever_logo?e=1787788800&v=beta&t=3Q5OxKH7oSj6TNDBGZU6kKKvVOCBxcekrY7_jBt3Mdw",
+          "width": 400,
+          "height": 400
+        },
+        "urn": "108100242",
+        "companyId": "108100242"
+      },
+      "postedAt": {
+        "timestamp": 1778178722462,
+        "date": "2026-05-07T18:32:02.462Z",
+        "postedAgoShort": "3mo",
+        "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "socialContent": {
+        "hideCommentsCount": false,
+        "hideReactionsCount": false,
+        "hideSocialActivityCounts": false,
+        "hideShareAction": false,
+        "hideSendAction": false,
+        "hideRepostsCount": false,
+        "hideViewsCount": false,
+        "trustInterventionBanner": null,
+        "hideReactAction": false,
+        "hideCommentAction": false,
+        "shareUrl": "https://www.linkedin.com/posts/aimlever_startups-need-ai-partners-that-can-actually-activity-7458222128337813505-wgQC?",
+        "showContributionExperience": false,
+        "showSocialDetail": true
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7458222128337813505",
+      "shareUrn": "urn:li:share:7458222125531955200",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7458222125531955200",
+      "engagement": null
+    },
+    "engagement": {
+      "id": "7458308441313431552",
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 2
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7425565196842074112",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_one-space-im-increasingly-bullish-on-%F0%9D%91%B4-activity-7425565196842074112-LskL",
+    "content": "One space I’m increasingly bullish on: 𝑴𝒂𝒄𝒉𝒊𝒏𝒆 𝑳𝒆𝒂𝒓𝒏𝒊𝒏𝒈 (𝒂𝒏𝒅 𝑮𝒆𝒏𝑨𝑰) 𝒊𝒏 𝑴𝒂𝒓𝒌𝒆𝒕𝒊𝒏𝒈 𝑴𝒊𝒙 𝑴𝒐𝒅𝒆𝒍𝒊𝒏𝒈\n\nI’ll be honest: Traditional MMM feels stuck in the past. It tells you what worked, but does not touch upon what to do next. And in a world where channels, audiences, and costs shift weekly if not daily, that’s no longer enough.\n\nML-powered MMM changes the game. Instead of static, assumption-heavy models, we’re moving toward systems that learn continuously, run simulations, and recommend actions in real time.\n\nIn practical terms:\n👉 Models suggest where budgets should move to improve ROI.\n👉 Teams can test “what-if” scenarios before spending a dollar (Optimizing for the Business folks!).\n👉 Non-linear channel interactions are handled naturally.\n👉 Optimization happens continuously, not quarterly.\n👉 Less gut-feel, fewer rigid assumptions. More data-led structure.\n\n𝘏𝘦𝘳𝘦’𝘴 𝘮𝘺 𝘵𝘢𝘬𝘦:\nI see massive headroom here as MMM is evolving from an analytics artifact into a complete decision engine. GenAI adds another few layer of upsides including but not limited to: Faster scenario exploration, more accessible insights, real time system changes and better collaboration between marketing, finance, and data teams.\n\n𝘍𝘰𝘳 𝘔𝘢𝘳𝘬𝘦𝘵𝘪𝘯𝘨 𝘓𝘦𝘢𝘥𝘦𝘳𝘴 𝘸𝘩𝘰 𝘤𝘢𝘳𝘦 𝘢𝘣𝘰𝘶𝘵 𝘛𝘦𝘤𝘩:\nThe real advantage won’t come from buying another fancy dashboard, but it will come from rebuilding MMM around ML-first thinking.\n\n𝘚𝘪𝘥𝘦 𝘕𝘰𝘵𝘦 - Been a little quiet on LinkedIn lately. Not disappearing and most certainly not checked out. Just out spending time learning a few new things that genuinely excite me. Also I am really grateful to everyone who reached out to check in, appreciate this community a lot more than I say out loud!\n\nAlso image created using Google Nano Banana!",
+    "contentAttributes": [
+      {
+        "start": 1712,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/google/",
+        "textLink": null,
+        "company": {
+          "id": "1441",
+          "name": "Google",
+          "linkedinUrl": "https://www.linkedin.com/company/google/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1770392703257,
+      "date": "2026-02-06T15:45:03.257Z",
+      "postedAgoShort": "6mo",
+      "postedAgoText": "6 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQHyNdzbXDPZOA/feedshare-shrink_1280/B4DZwzg1d1J0Ac-/0/1770390771845?e=1787788800&v=beta&t=mM2aQUAT4jgUiVN6hpsVjWa-rZHBu0MjtQvq15GSCkg",
+        "width": 1024,
+        "height": 1024
+      }
+    ],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_one-space-im-increasingly-bullish-on-%F0%9D%91%B4-activity-7425565196842074112-LskL?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7425565196842074112",
+    "shareUrn": "urn:li:share:7425557100317016064",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7425557100317016064",
+    "engagement": {
+      "id": "7425565196842074112",
+      "likes": 12,
+      "comments": 0,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 11
+        },
+        {
+          "type": "INTEREST",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7478069975195512832",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_hiring-activity-7478069975195512832-zLrO",
+    "content": "The recent layoffs at Samsung Electronics America hit close to home.\n\nOver the years, I’ve had the opportunity to work with several Samsung teams and get to know some incredibly talented people. Seeing familiar names among those affected has been genuinely difficult.\n\nTo everyone going through this: I’m truly sorry. I know this is an incredibly uncertain time, but this layoff does not define your talent or the impact you’ve made.\n\nIf I can help in any way, please reach out. Whether it’s reviewing your resume, preparing for interviews, discussing your job search, or making introductions within my network, I’m happy to volunteer my time.\n\nIf you’re #hiring, I’d be glad to connect you with exceptional marketers, product managers, software engineers, data engineers, analysts, data scientists, AI engineers, and other talented professionals who are looking for their next opportunity.\n\nI can’t promise I’ll be able to help everyone, but I do promise I’ll try to help as many people as I can. My inbox is always open.",
+    "contentAttributes": [
+      {
+        "start": 22,
+        "length": 27,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/samsung-electronics-america/",
+        "textLink": null,
+        "company": {
+          "id": "1447520",
+          "name": "Samsung Electronics America",
+          "linkedinUrl": "https://www.linkedin.com/company/samsung-electronics-america/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1782910817908,
+      "date": "2026-07-01T13:00:17.908Z",
+      "postedAgoShort": "1mo",
+      "postedAgoText": "1 month ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQE8RJ3xETMBdA/feedshare-image-high-res/B4DZ8c_V3RKYAU-/0/1782897795015?e=1787788800&v=beta&t=J_wqz6-hrNiU9T6siIs9LC02ze5cABHwsPkbS-uA7Og",
+        "width": 1402,
+        "height": 1122
+      }
+    ],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_hiring-activity-7478069975195512832-zLrO?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7478069975195512832",
+    "shareUrn": "urn:li:share:7478015368704409600",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7478015368704409600",
+    "engagement": {
+      "id": "7478069975195512832",
+      "likes": 35,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 26
+        },
+        {
+          "type": "APPRECIATION",
+          "count": 9
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7457129284369891329",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_invictushiring-nowhiring-techjobs-activity-7457129284369891329--RLg",
+    "content": "For anyone in my network looking for new roles, please reach out and I can make introductions!",
+    "contentAttributes": [],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1777918168156,
+      "date": "2026-05-04T18:09:28.156Z",
+      "postedAgoShort": "3mo",
+      "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "repostId": "7455628077327339521",
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_invictushiring-nowhiring-techjobs-activity-7457129284369891329--RLg?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7457129284369891329",
+    "shareUrn": "urn:li:share:7457129283891814400",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7457129283891814400",
+    "repost": {
+      "id": "7455628077327339521",
+      "linkedinUrl": "https://www.linkedin.com/posts/harikakumbha_invictushiring-nowhiring-techjobs-activity-7455628077327339521-xLmp",
+      "content": "Invictus is Hiring! \n\nWe’re looking for talented professionals across multiple roles:\n🔹 Adobe Target Developer | Chennai | 4–6 yrs\nSkills: Adobe Target (at.js/Web SDK), JavaScript, HTML, CSS, Adobe Launch, A/B Testing & Personalization\n\n🔹 Data Scientist | Chennai | 5+ yrs\nSkills: Python, SQL, Spark/Hive, AWS/GCP/Azure\n\n🔹 Product Manager (MarTech) | New Jersey, US | 5–8+ yrs\nSkills: Adobe Experience Cloud (Campaign, RTCDP, AEM, Workfront), GCP/BigQuery, SQL, Python, Agile, Data Privacy\n\n📩 Mail your resume to: harika@invictusdata.ai\n\nKnow someone who’s a great fit? Tag them or share this post!\n\n#InvictusHiring #NowHiring #TechJobs #DataScience #ProductManagement #Adobe #MarTech #ChennaiJobs #USJobs #CareerOpportunities",
+      "contentAttributes": [
+        {
+          "start": 0,
+          "length": 8,
+          "type": "COMPANY_NAME",
+          "hyperlink": "https://www.linkedin.com/company/invictus-data/",
+          "textLink": null,
+          "company": {
+            "id": "83478430",
+            "name": "Invictus",
+            "linkedinUrl": "https://www.linkedin.com/company/invictus-data/"
+          }
+        },
+        {
+          "start": 514,
+          "length": 22,
+          "type": "TEXT_LINK",
+          "hyperlink": null,
+          "textLink": "mailto:harika@invictusdata.ai"
+        }
+      ],
+      "author": {
+        "id": "ACoAADONHA4BqvHwcCVCdUYSmRApz-0dSMe7puc",
+        "universalName": null,
+        "publicIdentifier": "harikakumbha",
+        "type": "profile",
+        "name": "Harika K",
+        "linkedinUrl": "https://www.linkedin.com/in/harikakumbha?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAADONHA4BqvHwcCVCdUYSmRApz-0dSMe7puc",
+        "info": "HR Manager @Invictus | Ex-CIQ",
+        "website": null,
+        "websiteLabel": null,
+        "avatar": {
+          "url": "https://media.licdn.com/dms/image/v2/D5603AQGoHioLDmbAbQ/profile-displayphoto-crop_800_800/B56Zec5zvKHEAQ-/0/1750684093094?e=1787788800&v=beta&t=N6bgiT5dUGmiqc1GaptTZDdf4khDp945np49iZZGDdg",
+          "width": 800,
+          "height": 800
+        },
+        "urn": "864885774",
+        "profileId": "ACoAADONHA4BqvHwcCVCdUYSmRApz-0dSMe7puc"
+      },
+      "postedAt": {
+        "timestamp": 1777560252506,
+        "date": "2026-04-30T14:44:12.506Z",
+        "postedAgoShort": "3mo",
+        "postedAgoText": "3 months ago • Visible to anyone on or off LinkedIn"
+      },
+      "postImages": [],
+      "socialContent": {
+        "hideCommentsCount": false,
+        "hideReactionsCount": false,
+        "hideSocialActivityCounts": false,
+        "hideShareAction": false,
+        "hideSendAction": false,
+        "hideRepostsCount": false,
+        "hideViewsCount": false,
+        "trustInterventionBanner": null,
+        "hideReactAction": false,
+        "hideCommentAction": false,
+        "shareUrl": "https://www.linkedin.com/posts/harikakumbha_invictushiring-nowhiring-techjobs-activity-7455628077327339521-xLmp?",
+        "showContributionExperience": false,
+        "showSocialDetail": true
+      },
+      "comments": [],
+      "header": {
+        "text": null
+      },
+      "entityId": "7455628077327339521",
+      "shareUrn": "urn:li:share:7455628076765347841",
+      "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7455628076765347841",
+      "engagement": null
+    },
+    "engagement": {
+      "id": "7457129284369891329",
+      "likes": 10,
+      "comments": 3,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 10
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7355314791869005824",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_the-impossible-art-of-teaching-machines-to-activity-7355314791869005824-zUyx",
+    "content": "🎧 𝑼𝒏𝒎𝒊𝒙 𝒕𝒉𝒆 𝑴𝒊𝒙: 𝑻𝒉𝒆 𝑺𝒄𝒊𝒆𝒏𝒄𝒆 𝒐𝒇 𝑯𝒆𝒂𝒓𝒊𝒏𝒈 𝑳𝒊𝒌𝒆 𝒂 𝑯𝒖𝒎𝒂𝒏\n\nImagine unbaking a cake…....to get the original ingredients back. It’s like telling a computer: “Here’s a smoothie. Now give me back all the berries, also…...surprise! There may be some peanut butter, who knows?” That’s exactly [𝘰𝘳 𝘢𝘱𝘱𝘳𝘰𝘹𝘪𝘮𝘢𝘵𝘦𝘭𝘺] what we ask machines to do in Audio Source Separation - 𝘱𝘶𝘭𝘭 𝘤𝘭𝘦𝘢𝘯 𝘴𝘪𝘨𝘯𝘢𝘭𝘴 𝘧𝘳𝘰𝘮 𝘤𝘩𝘢𝘰𝘵𝘪𝘤 𝘴𝘰𝘶𝘯𝘥 𝘮𝘪𝘹𝘦𝘴.\n\n🧠 Over the past couple of weeks, I have been actively diving into this topic in detail and in my latest Medium Article, I dive into:\n* Why old-school math (like ICA) still matters\n* What makes audio so hard to “unmix”\n* And how we're teaching machines to listen like humans\n\n✨ No Paywall [free access] for Friends\n 🔗 https://lnkd.in/g5m_sect\n\n𝘙𝘦𝘢𝘥 𝘮𝘺 𝘢𝘳𝘵𝘪𝘤𝘭𝘦, 𝘢𝘯𝘥 𝘱𝘪𝘯𝘨 𝘮𝘦 𝘸𝘪𝘵𝘩 𝘲𝘶𝘦𝘴𝘵𝘪𝘰𝘯𝘴, 𝘵𝘩𝘰𝘶𝘨𝘩𝘵𝘴, 𝘰𝘳 𝘫𝘶𝘴𝘵 𝘵𝘰 𝘯𝘦𝘳𝘥 𝘰𝘶𝘵, also if you're working on ML, Audio, or Real-world Signal chaos, feel free reach out to me. Always happy to jam on ideas and developments in the field! 🚀\n\n🚀 Follow me on my journey for more no-fluff explorations in Generative AI, Signal Processing, Edge-based ML Deployments and Beyond!",
+    "contentAttributes": [
+      {
+        "start": 507,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/medium-com/",
+        "textLink": null,
+        "company": {
+          "id": "3039001",
+          "name": "Medium",
+          "linkedinUrl": "https://www.linkedin.com/company/medium-com/"
+        }
+      },
+      {
+        "start": 720,
+        "length": 24,
+        "type": "TEXT_LINK",
+        "hyperlink": null,
+        "textLink": "https://lnkd.in/g5m_sect"
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1753643701522,
+      "date": "2025-07-27T19:15:01.522Z",
+      "postedAgoShort": "1yr",
+      "postedAgoText": "1 year ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [],
+    "article": {
+      "title": "The Impossible Art of Teaching Machines to Hear Like Humans",
+      "subtitle": "ojaashampiholi.medium.com",
+      "link": "https://ojaashampiholi.medium.com/the-impossible-art-of-teaching-machines-to-hear-like-humans-2456a05f7b0f?source=friends_link&sk=ea649563557d88d7273dc4a5c4689169",
+      "linkLabel": "Open article: The Impossible Art of Teaching Machines to Hear Like Humans by ojaashampiholi.medium.com",
+      "description": null,
+      "image": {
+        "url": "https://media.licdn.com/dms/image/sync/v2/D5627AQFbMdVxh8IFyA/articleshare-shrink_1280_800/B56ZhNJ0eXG0AQ-/0/1753641077516?e=1786946400&v=beta&t=OSoiAA8phDtKCepiFkAvF22Scx_-yVRZk-FDwYcKo78",
+        "width": 1200,
+        "height": 800
+      }
+    },
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_the-impossible-art-of-teaching-machines-to-activity-7355314791869005824-zUyx?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7355314791869005824",
+    "shareUrn": "urn:li:share:7355310213932990465",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7355310213932990465",
+    "engagement": {
+      "id": "7355314791869005824",
+      "likes": 12,
+      "comments": 0,
+      "shares": 1,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 8
+        },
+        {
+          "type": "INTEREST",
+          "count": 3
+        },
+        {
+          "type": "EMPATHY",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  },
+  {
+    "type": "post",
+    "id": "7486740792552742912",
+    "linkedinUrl": "https://www.linkedin.com/posts/ojaashampiholi_to-the-folks-in-my-network-who-reached-out-activity-7486740792552742912-DJ6x",
+    "content": "To the folks in my network who reached out asking what I have been upto recently, I’m building a WhatsApp assistant. The responses are backed by a RAG pipeline over my own curated knowledge base (surprisingly covers a range of topics!), so hallucinations are largely under control.\n\nBut WhatsApp introduces an interesting challenge. Every message comes in through a webhook, so each request is effectively stateless. The “memory” of the conversation has to live somewhere else. In my case, that’s a database that stores the conversation history and user context before each LLM call.\n\nAs conversations get longer, the context grows. Keeping everything isn’t scalable, but trimming too aggressively means losing information that could be important a few messages later. It feels less like a storage problem and more importantly like a memory management problem.\n\nI’m currently exploring different ways to handle it including conversation summarization, semantic retrieval, separating short-term & long-term memory. The idea that seems successful so far for me is treating memory as another retrieval layer instead of a chat history.\n\nIf you’ve built AI agents that you or other people actually use, what ended up working for you? Was there a particular architecture or design pattern that held up well in production, or did you find yourself iterating away from your initial approach?\n\nPlease get in touch if you want to swap notes or discuss more details.\n\nNote - These days I do enjoy image generation using LLMs, so attaching one more sample here. Image by ChatGPT by OpenAI",
+    "contentAttributes": [
+      {
+        "start": 1570,
+        "length": 6,
+        "type": "COMPANY_NAME",
+        "hyperlink": "https://www.linkedin.com/company/openai/",
+        "textLink": null,
+        "company": {
+          "id": "11130470",
+          "name": "OpenAI",
+          "linkedinUrl": "https://www.linkedin.com/company/openai/"
+        }
+      }
+    ],
+    "author": {
+      "id": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "universalName": null,
+      "publicIdentifier": "ojaashampiholi",
+      "type": "profile",
+      "name": "Ojaas Hampiholi",
+      "linkedinUrl": "https://www.linkedin.com/in/ojaashampiholi?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw",
+      "info": "Data Scientist | Agentic AI & GenAI | Customer Intelligence @ 380M+ Scale | Samsung, Ex-Amazon",
+      "website": null,
+      "websiteLabel": null,
+      "avatar": {
+        "url": "https://media.licdn.com/dms/image/v2/C4E03AQGxWYOmgrEWDg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1620386586360?e=1787788800&v=beta&t=r2ubYyPW3ipPMrDaxaosK7y5RzuC7KgBgIm8D0RqoJ8",
+        "width": 800,
+        "height": 800
+      },
+      "urn": "759407036",
+      "profileId": "ACoAAC1DobwBlkhvfOtinubOXsEnNpJKhcWsTJw"
+    },
+    "postedAt": {
+      "timestamp": 1784978101862,
+      "date": "2026-07-25T11:15:01.862Z",
+      "postedAgoShort": "2w",
+      "postedAgoText": "2 weeks ago • Visible to anyone on or off LinkedIn"
+    },
+    "postImages": [
+      {
+        "url": "https://media.licdn.com/dms/image/v2/D4D22AQFR11wkd7CzVw/feedshare-shrink_1280/B4DZ.YFhk3JAAU-/0/1784963013392?e=1787788800&v=beta&t=EqkQ0t_dEh64PoLZQF5ux9FxvprAwm4dVxdWpG2rgFI",
+        "width": 1122,
+        "height": 1402
+      }
+    ],
+    "socialContent": {
+      "hideCommentsCount": false,
+      "hideReactionsCount": false,
+      "hideSocialActivityCounts": false,
+      "hideShareAction": false,
+      "hideSendAction": false,
+      "hideRepostsCount": false,
+      "hideViewsCount": false,
+      "trustInterventionBanner": null,
+      "hideReactAction": false,
+      "hideCommentAction": false,
+      "shareUrl": "https://www.linkedin.com/posts/ojaashampiholi_to-the-folks-in-my-network-who-reached-out-activity-7486740792552742912-DJ6x?",
+      "showContributionExperience": false,
+      "showSocialDetail": true
+    },
+    "header": {
+      "text": null
+    },
+    "entityId": "7486740792552742912",
+    "shareUrn": "urn:li:share:7486677512912048128",
+    "shareLinkedinUrl": "https://www.linkedin.com/feed/update/urn:li:share:7486677512912048128",
+    "engagement": {
+      "id": "7486740792552742912",
+      "likes": 8,
+      "comments": 1,
+      "shares": 0,
+      "reactions": [
+        {
+          "type": "LIKE",
+          "count": 7
+        },
+        {
+          "type": "PRAISE",
+          "count": 1
+        }
+      ]
+    },
+    "reactionIds": [],
+    "commentIds": [],
+    "query": {
+      "sortBy": "date",
+      "page": "1",
+      "targetUrl": "https://www.linkedin.com/in/ojaashampiholi/",
+      "sessionId": "1b8518a0-874b-4e40-a93e-b16443f40e5e"
+    }
+  }
+]

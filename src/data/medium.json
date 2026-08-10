@@ -1,0 +1,35 @@
+{
+  "articles": [
+    {
+      "title": "The Impossible Art of Teaching Machines to Hear Like Humans",
+      "url": "https://ojaashampiholi.medium.com/the-impossible-art-of-teaching-machines-to-hear-like-humans-2456a05f7b0f?source=rss-9d38e744e2f1------2",
+      "publishedAt": "2025-07-27T18:30:47.000Z",
+      "description": "Picture this: you&#x2019;re at a loud dinner party. The kind where four people are talking over each other, someone&#x2019;s dog is barking at nothing&#x2026; Continue reading on Medium »"
+    },
+    {
+      "title": "Forecasting 101: A Beginner’s Guide",
+      "url": "https://ojaashampiholi.medium.com/forecasting-101-a-beginners-guide-ed0e1c5dacf2?source=rss-9d38e744e2f1------2",
+      "publishedAt": "2025-03-08T12:18:43.000Z",
+      "description": "Forecasting is a crucial tool in business and finance, enabling organizations to anticipate and prepare for future trends and changes in&#x2026; Continue reading on Medium »"
+    },
+    {
+      "title": "Simplifying Software Debugging: A Closer Look at Probabilistic Delta Debugging",
+      "url": "https://ojaashampiholi.medium.com/simplifying-software-debugging-a-closer-look-at-probabilistic-delta-debugging-2bc25fed458e?source=rss-9d38e744e2f1------2",
+      "publishedAt": "2024-08-12T17:52:41.000Z",
+      "description": "Photo by Caspar Camille Rubin on Unsplash Imagine you’re a software developer, and your code is riddled with bugs. You need to identify the root cause of the issue, but the codebase is massive, and manually debugging each line is a daunting task. This is where delta debugging comes in — a technique used to isolate the problematic part of the code. Recently, researchers have made significant improvements to this technique using probabilistic methods. In this article, we’ll delve into the world of probabilistic delta debugging and explore the insights and simplifications proposed by a team of re"
+    },
+    {
+      "title": "Unleashing the Power of Raspberry Pi: Building Your Own Home Server",
+      "url": "https://ojaashampiholi.medium.com/unleashing-the-power-of-raspberry-pi-building-your-own-home-server-86d717f00213?source=rss-9d38e744e2f1------2",
+      "publishedAt": "2024-05-20T03:52:04.000Z",
+      "description": "Image Uploaded by Igor Omilaev on Unsplash In the digital age, where connectivity and data management are paramount, having a reliable home server can streamline your life in remarkable ways. Enter Raspberry Pi, the credit-card-sized computer that packs a punch. In this series of articles, we’ll embark on a journey to harness the full potential of Raspberry Pi and construct your very own home server, tailored to your needs. Introduction: The Versatile Raspberry Pi Raspberry Pi isn’t just a hobbyist’s dream; it’s a robust computing platform capable of handling diverse tasks. From media streamin"
+    },
+    {
+      "title": "PySpark Analysis on Airport Data",
+      "url": "https://medium.com/data-science/pyspark-analysis-on-airport-data-6d10aaf9cbb1?source=rss-9d38e744e2f1------2",
+      "publishedAt": "2021-05-16T22:48:40.000Z",
+      "description": "Analyzing Airport and Flights Data using Big Data Platform PySpark and Google Collaboratory Notebook Photo by Carlos Muza on Unsplash Big data is a collection of massive and complex data sets and data volume that include huge quantities of data, data management capabilities, social media analytics, and real-time data. Big Data means data that can not be processed by streamlined processing methods because of the sheer huge size of data to be processed. Big Data is also defined as the system of handling large amounts of data to produce results in real-time with very little latency. Apache Spark "
+    }
+  ],
+  "topics": []
+}
