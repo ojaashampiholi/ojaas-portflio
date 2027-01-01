@@ -7,7 +7,6 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-
     "fetch-linkedin": "node scripts/fetch-linkedin.js",
     "fetch-medium": "node scripts/fetch-medium.js",
     "parse-resume": "node scripts/parse-resume.js",
@@ -15,11 +14,10 @@
     "extract-medium-topics": "node scripts/extract-medium-topics.js",
     "extract-topics": "node scripts/extract-topics.js",
     "build-data": "node scripts/build-data.js",
-
     "pipeline": "npm run fetch-linkedin && npm run fetch-medium && npm run parse-resume && npm run extract-resume-structured && npm run extract-medium-topics && npm run extract-topics && npm run build-data"
   },
   "dependencies": {
-    "astro": "^5.0.0",
+    "astro": "7.5.8",
     "dotenv": "^16.4.5",
     "pdf-parse": "^1.1.1"
   }
